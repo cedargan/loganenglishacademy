@@ -32,6 +32,10 @@ defaults:
     values:
       image: /assets/images/og-image.png
 
+# Cloudflare Pages reads _redirects from the built site.
+include:
+  - _redirects
+
 # This repo started as the Minima theme itself; keep its own files off the site.
 exclude:
   - README.md
