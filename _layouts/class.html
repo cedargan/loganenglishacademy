@@ -18,8 +18,8 @@ layout: article
 
 {%- if books.course.size > 0 %}
 <h2>지금 쓰는 책</h2>
+{%- for b in books.course %}
 <ul class="course-list">
-  {%- for b in books.course %}
   <li>
     {%- if b.cover %}
     <img class="cover" src="{{ b.cover | relative_url }}" alt="" width="216" height="{{ b.cover_h | default: 288 }}" loading="lazy">
@@ -28,9 +28,8 @@ layout: article
     {%- endif %}
     <div><b>{{ b.title }}</b><small>{{ b.series }}</small>{% if b.ko %}<p>{{ b.ko }}</p>{% endif %}</div>
   </li>
-  {%- endfor %}
 </ul>
-{%- assign previews = books.inside | where: "part", "course" %}
+{%- assign previews = books.inside | where: "part", "course" | where: "title", b.title %}
 {%- if previews.size > 0 %}
 <div class="inside-pages">
   {%- for x in previews %}
@@ -41,6 +40,7 @@ layout: article
   {%- endfor %}
 </div>
 {%- endif %}
+{%- endfor %}
 {%- endif %}
 
 {%- if books.readers.size > 0 %}
