@@ -3,8 +3,8 @@ layout: blog-post
 title: "로건원어민영어 English Roadmap"
 date: 2026-11-10
 description: "우리 아이의 영어 여정을 한눈에 볼 수 있는 로건원어민영어 English Roadmap을 소개합니다."
-image: /assets/images/blog/english-roadmap/cover.jpg
-image_alt: "계단을 오르며 위를 가리키는 여자아이"
+image: /assets/images/blog/english-roadmap/roadmap-cover.jpg
+image_alt: "모눈종이에 마커로 그린 계단. 계단마다 English Roadmap 단계가 적혀 있어요: Pre-A1 Sounds and Words, A1 Sentences, A2 Stories, B1 Opinions, B2 Arguments, 화살표 끝에 C1 Perspectives."
 ---
 
 안녕하세요~^^ 로건원어민영어입니다.
