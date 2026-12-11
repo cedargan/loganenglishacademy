@@ -449,8 +449,6 @@ a {
   .consult span { color: #c9dcec; }
 }
 
-.class-roadmap-link { margin-top: -4px; font-size: .95rem; }
-.class-roadmap-link a { color: var(--blue); font-weight: 700; }
 .class-info {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(#{"min(100%, 240px)"}, 1fr)); gap: 12px; margin: 36px 0 0;
   section:first-child { grid-column: 1 / -1; }
