@@ -28,22 +28,21 @@
         font-weight: 600;
         letter-spacing: .07em;
         text-transform: uppercase;
-        color: var(--gold);
+        color: var(--blue-tint);
       }
       .hero h1 {
-        font-family: var(--font-display);
-        font-weight: 800;
+        font-family: var(--font-title);
+        font-weight: 900;
         font-size: clamp(2.2rem, 4.8vw, 4rem);
         line-height: 1.08;
-        letter-spacing: -.035em;
+        letter-spacing: .01em;
         color: #fff;
-        margin: 0 0 20px;
-      }
+        margin: 0 0 20px; font-synthesis: none;}
       .hero-sub {
         margin: 0 0 30px;
         font-size: 1.1rem;
         line-height: 1.6;
-        color: #c6d0e4;
+        color: #c9dcec;
         max-width: 48ch;
         margin-inline: auto;
       }
@@ -61,7 +60,7 @@
       }
       .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
       .btn-gold { background: var(--gold); color: var(--navy); padding-left: 14px; }
-      .btn-gold:hover { background: #f5cf77; color: var(--navy); }
+      .btn-gold:hover { background: #ffe14d; color: var(--navy); }
       .btn-ghost { background: rgba(255, 255, 255, .1); color: #fff; }
       .btn-ghost:hover { background: rgba(255, 255, 255, .18); color: #fff; }
       .btn-gold .ico { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: var(--gold); }
@@ -78,7 +77,7 @@
         margin: 0 0 6px;
       }
       .sec .sub { margin: 0 0 22px; color: var(--muted); max-width: 60ch; }
-      .sec .kicker { margin: 0 0 10px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9a7a1c; }
+      .sec .kicker { margin: 0 0 10px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
 
       /* Why Logan English: six pillars */
       .pillars {
@@ -89,7 +88,7 @@
         background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px 20px 18px;
         display: flex; flex-direction: column; gap: 8px;
       }
-      .pillar .num { font-family: var(--font-display); font-weight: 800; font-size: .85rem; letter-spacing: .06em; color: var(--gold); filter: brightness(.78); }
+      .pillar .num { font-family: var(--font-display); font-weight: 800; font-size: .85rem; letter-spacing: .06em; color: var(--blue); }
       .pillar .en { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; letter-spacing: -.02em; line-height: 1.1; }
       .pillar .ko { font-weight: 700; font-size: 1rem; color: var(--navy); }
       .pillar p { margin: 0; font-size: .95rem; line-height: 1.6; color: var(--muted); }
@@ -103,7 +102,7 @@
         background: var(--wash); border: 1px solid var(--border); color: var(--text); text-decoration: none;
         transition: background .15s;
       }
-      .teacher:hover { background: #eceef5; color: var(--text); }
+      .teacher:hover { background: #d3e9f7; color: var(--text); }
       .teacher:hover .more { text-decoration: underline; }
       .teacher-pic {
         display: block; width: 132px; height: 132px; border-radius: 50%; overflow: hidden; background: var(--gold); flex-shrink: 0;
@@ -128,7 +127,7 @@
         display: grid;
         grid-template-columns: minmax(0, 1fr);
       }
-      .lib h2 { margin: 0 0 10px; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.05; letter-spacing: -.03em; }
+      .lib h2 { margin: 0 0 10px; font-family: var(--font-title); font-weight: 900; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.05; letter-spacing: .01em; font-synthesis: none;}
       .lib-copy p { margin: 0 0 14px; color: var(--muted); max-width: 56ch; }
       .series { display: flex; flex-wrap: wrap; gap: 8px; }
       .series a {
@@ -157,11 +156,11 @@
         align-items: center;
       }
       .cta h2 { color: #fff; font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.15; margin: 0 0 10px; }
-      .cta p { margin: 0; color: #c6d0e4; line-height: 1.6; max-width: 48ch; }
+      .cta p { margin: 0; color: #c9dcec; line-height: 1.6; max-width: 48ch; }
       .cta-card { background: rgba(255, 255, 255, .08); border-radius: 20px; padding: 20px 24px; display: grid; gap: 6px; min-width: min(100%, 300px); }
-      .cta-card .tel { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 3.4vw, 2rem); letter-spacing: -.02em; color: var(--gold); text-decoration: none; }
+      .cta-card .tel { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 3.4vw, 2rem); letter-spacing: -.02em; color: #fff; text-decoration: none; }
       .cta-card .tel:hover { color: #fff; }
-      .cta-card small { color: #c6d0e4; font-size: .9rem; line-height: 1.5; }
+      .cta-card small { color: #c9dcec; font-size: .9rem; line-height: 1.5; }
       .cta-card .more { color: #fff; margin-top: 6px; }
       .cta-card .cta-btn { margin-top: 8px; justify-content: center; }
 
@@ -211,7 +210,7 @@
             <span class="kicker">About Logan · 원장 소개</span>
             <strong>미국 시애틀 출신 원어민 원장, 로건입니다.</strong>
             <span class="teacher-sub">한국에서 영어를 가르친 지 14년. 2022년 전주에 로건원어민영어를 열고, 한 명 한 명의 영어가 자라는 모습을 직접 지켜보고 있습니다.</span>
-            <span class="more">원장 소개와 수업 이야기 더 보기 →</span>
+            <span class="more">원장 소개와 수업 이야기 더 보기</span>
           </span>
         </a>
       </section>
@@ -221,7 +220,7 @@
         <h2 id="classes-title">다섯 개의 반, 하나의 길</h2>
         <p class="sub">처음 영어를 시작하는 파닉스 단계부터 원어민 책을 읽고 토론하는 5~6학년 반까지. 반 이름은 우리가 함께 키우고 싶은 마음가짐이에요. 반을 누르면 수준과 지금 읽는 책을 볼 수 있어요.</p>
         {% include class-tiles.html %}
-        <a class="more" href="{{ '/classes/' | relative_url }}">반 소개 전체 보기 →</a>
+        <a class="more" href="{{ '/classes/' | relative_url }}">반 소개 전체 보기</a>
       </section>
 
       <section class="lib" aria-labelledby="lib-title">
@@ -247,10 +246,10 @@
         </div>
         <div class="cta-card">
           <a class="tel" href="tel:+821025967060">010-2596-7060</a>
-          <small>전주시 만성중앙로 17-8, 2층 · <a href="https://naver.me/GlGNAbaA" target="_blank" rel="noopener" style="color:#fff">네이버 지도 ↗</a></small>
-          <a class="btn btn-gold cta-btn" href="{{ '/consult/' | relative_url }}">온라인 상담 신청 (3분) →</a>
-          <a class="more" href="{{ '/faq/' | relative_url }}">자주 묻는 질문 →</a>
-          <a class="more" href="{{ '/about/#contact' | relative_url }}">학원 소개와 오시는 길 →</a>
+          <small>전주시 만성중앙로 17-8, 2층 · <a href="https://naver.me/GlGNAbaA" target="_blank" rel="noopener" style="color:#fff">네이버 지도</a></small>
+          <a class="btn btn-gold cta-btn" href="{{ '/consult/' | relative_url }}">온라인 상담 신청 (3분)</a>
+          <a class="more" href="{{ '/faq/' | relative_url }}">자주 묻는 질문</a>
+          <a class="more" href="{{ '/about/#contact' | relative_url }}">학원 소개와 오시는 길</a>
         </div>
       </section>
 

@@ -4,15 +4,16 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Book Audio Page Generator — Logan English Academy</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --accent:#1b2b4b;--accent-dark:#24365c;--accent-light:#eef1f7;
-  --text:#111a2e;--text-muted:#596276;
-  --bg:#f3f4f8;--white:#ffffff;--border:#e4e7ee;--radius:16px;
-  --font-display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
-  --font-body:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --accent:#0277bd;--accent-dark:#24365c;--accent-light:#e3f2fb;
+  --text:#13294b;--text-muted:#5a6b80;
+  --bg:#e3f2fb;--white:#ffffff;--border:#d8e4ee;--radius:16px;
+  --font-title:"Logan Bebas","Noto Sans KR","Arial Narrow",sans-serif;--font-display:"Logan Nunito","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"Logan Nunito","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
   --green:#22c55e;--green-dim:#dcfce7;
 }
 body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh}
@@ -237,12 +238,13 @@ function generate() {
   <title>${titleE} — Logan English Academy</title>
   <meta name="description" content="${desc}" />
   <link rel="icon" type="image/png" href="/assets/images/logo80px.png" />
-  <meta name="theme-color" content="#1b2b4b" />
+  <meta name="theme-color" content="#13294b" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Logan English Academy" />
   <meta property="og:title" content="${titleE} — Logan English Academy" />
   <meta property="og:description" content="${desc}" />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Albert+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
   <link rel="stylesheet" href="/readingaudio/book.css" />
 </head>
 <body>
@@ -257,17 +259,17 @@ function generate() {
     <div class="nav-menu">
       <a href="/classes/">Classes<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="nav-drop">
-        <a href="/classes/kind/" style="--cls:#4a7fcb"><span class="dot" aria-hidden="true"></span>Kind<small>파닉스 · 첫 문장</small></a>
-        <a href="/classes/brave/" style="--cls:#c0572a"><span class="dot" aria-hidden="true"></span>Brave<small>초급 · 문장으로 말하기</small></a>
-        <a href="/classes/truth/" style="--cls:#7a5cbf"><span class="dot" aria-hidden="true"></span>Truth<small>초중급 · 짧은 챕터북</small></a>
-        <a href="/classes/virtue/" style="--cls:#2e9e7a"><span class="dot" aria-hidden="true"></span>Virtue<small>중급 · 챕터북 토론</small></a>
-        <a href="/classes/patience/" style="--cls:#b88a10"><span class="dot" aria-hidden="true"></span>Patience<small>중상급 · 원서 토론</small></a>
-        <a class="all" href="/classes/">모든 반 보기 →</a>
+        <a href="/classes/kind/">Kind<small>파닉스 · 첫 문장</small></a>
+        <a href="/classes/brave/">Brave<small>초급 · 문장으로 말하기</small></a>
+        <a href="/classes/truth/">Truth<small>초중급 · 짧은 챕터북</small></a>
+        <a href="/classes/virtue/">Virtue<small>중급 · 챕터북 토론</small></a>
+        <a href="/classes/patience/">Patience<small>중상급 · 원서 토론</small></a>
+        <a class="all" href="/classes/">모든 반 보기</a>
       </div>
     </div>
+    <a href="/blog/">Blog</a>
     <a href="/homework.html">Homework</a>
     <a href="/readingaudio/" aria-current="page">Reading Library</a>
-    <a href="/blog/">Blog</a>
     <a class="nav-optional" href="/about/#contact">Contact</a>
   </nav>
 </header>
@@ -275,7 +277,7 @@ function generate() {
 <div class="banner">
   <div class="banner-badge" aria-hidden="true">${emoji}</div>
   <div>
-    <div class="banner-title">${titleE}</div>
+    <h1 class="banner-title">${titleE}</h1>
     <div class="banner-author">${authorE}</div>
   </div>
   <div class="banner-meta">
@@ -301,6 +303,7 @@ function generate() {
       <a href="/readingaudio/">Reading Library</a>
       <a href="/blog/">Blog</a>
       <a href="/faq/">FAQ</a>
+      <a href="/tuition/">수강료</a>
       <a href="/consult/">상담 신청</a>
     </nav>
   </div>

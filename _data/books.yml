@@ -3,11 +3,7 @@
 
 kind:
   course:
-    - { title: "Beehive 1", series: "Oxford" }
-    - { title: "Starlight 1", series: "Oxford" }
-    - { title: "Everybody Up 2", series: "Oxford" }
-    - { title: "Picture Dictionary", series: "Oxford" }
-    - { title: "Activity Book", series: "Oxford" }
+    - { title: "Oxford Phonics 시리즈", series: "Oxford" }
   readers:
     - title: "Hello, Goodbye"
       series: "Read and Imagine · Starter"
