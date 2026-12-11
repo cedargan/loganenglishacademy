@@ -145,7 +145,9 @@ body {
 @media (max-width: 540px) {
   .site-header { flex-wrap: wrap; row-gap: 8px; padding-block: 12px 10px; }
   .site-header nav { margin-left: 0; width: 100%; flex-wrap: wrap; row-gap: 6px; }
-  .site-header nav a { background: var(--wash); color: var(--text); }
+  .site-header nav a { background: var(--wash); color: var(--text); padding: 7px 10px; }
+  // fill each row evenly when the menu wraps to two rows
+  .site-header nav > a, .site-header nav .nav-menu, .site-header nav .nav-menu > a { flex: 1 1 auto; justify-content: center; text-align: center; }
   .site-header .nav-drop { display: none !important; }
   .site-header .nav-menu > a .chev { display: none; }
 }
@@ -335,7 +337,8 @@ a {
   small { font-size: .78rem; font-weight: 700; letter-spacing: .04em; color: var(--muted); }
   b { font-family: var(--font-display); font-size: 1.02rem; line-height: 1.35; }
 }
-.blog-back { margin: 22px 0 0; text-align: center; font-size: .95rem; }
+.blog-article .blog-back { margin: 24px 0 0; text-align: center; font-size: .95rem; }
+@media (max-width: 560px) { .blog-pager .next { text-align: left; } }
 .blog-list-wrap { max-width: calc(1180px - 2 * clamp(16px, 3vw, 32px)); margin: 0 auto; padding: 28px 0 48px; }
 @media (max-width: 1180px) { .blog-list-wrap { padding-left: clamp(16px, 3vw, 32px); padding-right: clamp(16px, 3vw, 32px); } }
 .blog-list {
