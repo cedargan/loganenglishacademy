@@ -31,6 +31,14 @@ defaults:
       path: ""
     values:
       image: /assets/images/og-image.png
+  # Blog posts live in _posts/ as YYYY-MM-DD-<slug>.md and are served at /blog/<slug>/.
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: blog-post
+      permalink: /blog/:title/
+      author: 로건
 
 # Cloudflare Pages reads _redirects from the built site.
 include:

@@ -38,8 +38,8 @@ a { color: var(--accent); }
 .site-header .nav-drop a .dot{width:10px;height:10px;border-radius:50%;background:var(--cls,var(--navy));flex-shrink:0}
 .site-header .nav-drop a small{margin-left:auto;padding-left:14px;font-weight:500;font-size:.78rem;color:var(--muted)}
 .site-header .nav-drop a.all{justify-content:center;margin-top:4px;padding-top:10px;border-top:1px solid var(--border);border-radius:0 0 10px 10px;color:var(--navy)}
-@media(max-width:640px){.site-header nav .nav-optional{display:none}.site-header nav a{padding:8px 10px}}
-@media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%}.site-header nav a{background:var(--wash);color:var(--text)}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
+@media(max-width:900px){.site-header nav .nav-optional{display:none}}@media(max-width:720px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
+@media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%;flex-wrap:wrap;row-gap:6px}.site-header nav a{background:var(--wash);color:var(--text)}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
 
 /* ── Book title band ── */
 .ban, .banner {
