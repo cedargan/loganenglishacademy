@@ -1,6 +1,6 @@
 # Class book lists. Keyed by class slug.
 # course = the textbook(s) the class is using now (check the homework page), with cover in assets/images/books/ and a one-line Korean description; readers = home reading via the Reading Library;
-# inside = two publisher sample spreads (textbook + a storybook at the class's level), images in assets/images/books/inside/.
+# inside = publisher sample spreads shown under 지금 쓰는 책 (part: course) and 읽고 듣는 책 (part: readers, a storybook at the class's level); images in assets/images/books/inside/.
 
 kind:
   course:
@@ -13,16 +13,18 @@ kind:
     - img: /assets/images/books/inside/kind-textbook.jpg
       w: 1330
       h: 861
-      kind: "교재"
+      part: course
+      kind: "책 속 미리보기"
       title: "Oxford Phonics World 1"
-      where: "Unit 2 · 12–13쪽"
+      where: "Unit 2 · 12–13쪽 · 출판사 샘플"
       alt: "Oxford Phonics World 1 Unit 2 펼친 페이지: 알파벳 D 카드, 따라 쓰기, 첫소리 찾기, 챈트"
     - img: /assets/images/books/inside/kind-story.jpg
       w: 1330
       h: 867
-      kind: "이야기책"
+      part: readers
+      kind: "이야기책 미리보기"
       title: "Mansour and the Donkey"
-      where: "Classic Tales 1단계 · 2–3쪽"
+      where: "Classic Tales 1단계 · 2–3쪽 · 출판사 샘플"
       alt: "Mansour and the Donkey 펼친 페이지: 시장에서 수박을 파는 Mansour와 짧은 이야기 문장"
   readers:
     - title: "Hello, Goodbye"
@@ -61,16 +63,18 @@ brave:
     - img: /assets/images/books/inside/brave-textbook.jpg
       w: 1330
       h: 856
-      kind: "교재"
+      part: course
+      kind: "책 속 미리보기"
       title: "Oxford Discover 2"
-      where: "Unit 1 읽기 · 10–11쪽"
+      where: "Unit 1 읽기 · 10–11쪽 · 출판사 샘플"
       alt: "Oxford Discover 2 Unit 1 읽기 페이지 Amazing Animals: 새, 물고기, 양서류, 포유류 사진과 설명"
     - img: /assets/images/books/inside/brave-story.jpg
       w: 1330
       h: 863
-      kind: "이야기책"
+      part: readers
+      kind: "이야기책 미리보기"
       title: "The Town Mouse and the Country Mouse"
-      where: "Classic Tales 2단계 · 2–3쪽"
+      where: "Classic Tales 2단계 · 2–3쪽 · 출판사 샘플"
       alt: "The Town Mouse and the Country Mouse 펼친 페이지: 시골 쥐 집에 놀러 온 도시 쥐 그림과 대화"
   readers:
     - title: "The New Glasses"
@@ -109,16 +113,18 @@ truth:
     - img: /assets/images/books/inside/truth-textbook.jpg
       w: 1330
       h: 856
-      kind: "교재"
+      part: course
+      kind: "책 속 미리보기"
       title: "Oxford Discover 3"
-      where: "Unit 1 읽기 · 10–11쪽"
+      where: "Unit 1 읽기 · 10–11쪽 · 출판사 샘플"
       alt: "Oxford Discover 3 Unit 1 읽기 페이지 Having Fun: 세계의 축제, 스포츠, 가족 행사 사진과 글"
     - img: /assets/images/books/inside/truth-story.jpg
       w: 1330
       h: 942
-      kind: "이야기책"
+      part: readers
+      kind: "이야기책 미리보기"
       title: "Amazing Minibeasts"
-      where: "Read and Discover 3단계 · 4–5쪽"
+      where: "Read and Discover 3단계 · 4–5쪽 · 출판사 샘플"
       alt: "Amazing Minibeasts 펼친 페이지: 곤충, 거미류, 지네류, 연체동물 분류 그림과 설명"
   readers:
     - title: "Perseus"
@@ -157,16 +163,18 @@ virtue:
     - img: /assets/images/books/inside/virtue-textbook.jpg
       w: 1330
       h: 856
-      kind: "교재"
+      part: course
+      kind: "책 속 미리보기"
       title: "Oxford Discover 4"
-      where: "Unit 1 읽기 · 10–11쪽"
+      where: "Unit 1 읽기 · 10–11쪽 · 출판사 샘플"
       alt: "Oxford Discover 4 Unit 1 읽기 페이지 Bella's Home: 우주를 동경하는 아이 이야기와 시, 일러스트"
     - img: /assets/images/books/inside/virtue-story.jpg
       w: 1330
       h: 944
-      kind: "이야기책"
+      part: readers
+      kind: "이야기책 미리보기"
       title: "20,000 Leagues Under the Sea"
-      where: "Dominoes 1단계 · 4–5쪽"
+      where: "Dominoes 1단계 · 4–5쪽 · 출판사 샘플"
       alt: "20,000 Leagues Under the Sea 펼친 페이지: 잠수함 안 장면 그림과 이야기 본문"
   readers:
     - title: "The Wrong Trousers"
@@ -205,16 +213,18 @@ patience:
     - img: /assets/images/books/inside/patience-textbook.jpg
       w: 1400
       h: 896
-      kind: "교재"
+      part: course
+      kind: "책 속 미리보기"
       title: "Reading Explorer 1"
-      where: "Unit 11A · 148–149쪽"
+      where: "Unit 11A · 148–149쪽 · 출판사 샘플"
       alt: "Reading Explorer 1 Unit 11A 펼친 페이지: The Problem with Plastic 읽기 글과 독해 문제"
     - img: /assets/images/books/inside/patience-story.jpg
       w: 1330
       h: 944
-      kind: "이야기책"
+      part: readers
+      kind: "이야기책 미리보기"
       title: "Typhoon"
-      where: "Dominoes 2단계 · 2–3쪽"
+      where: "Dominoes 2단계 · 2–3쪽 · 출판사 샘플"
       alt: "Typhoon 펼친 페이지: 증기선 갑판 장면 그림과 이야기 본문"
   readers:
     - title: "Wayside School Gets a Little Stranger"
