@@ -1,5 +1,6 @@
 # Class book lists. Keyed by class slug.
-# course = the textbook(s) the class is using now (check the homework page), with cover in assets/images/books/ and a one-line Korean description; readers = home reading via the Reading Library.
+# course = the textbook(s) the class is using now (check the homework page), with cover in assets/images/books/ and a one-line Korean description; readers = home reading via the Reading Library;
+# inside = two publisher sample spreads (textbook + a storybook at the class's level), images in assets/images/books/inside/.
 
 kind:
   course:
@@ -8,6 +9,21 @@ kind:
       cover: /assets/images/books/oxford-phonics-world-1.jpg
       cover_h: 280
       ko: "알파벳의 이름과 소리부터 시작하는 파닉스 교재예요. 노래와 챈트로 소리를 익히고, 소리를 이어 첫 단어를 읽어요."
+  inside:
+    - img: /assets/images/books/inside/kind-textbook.jpg
+      w: 1330
+      h: 861
+      kind: "교재"
+      title: "Oxford Phonics World 1"
+      where: "Unit 2 · 12–13쪽"
+      alt: "Oxford Phonics World 1 Unit 2 펼친 페이지: 알파벳 D 카드, 따라 쓰기, 첫소리 찾기, 챈트"
+    - img: /assets/images/books/inside/kind-story.jpg
+      w: 1330
+      h: 867
+      kind: "이야기책"
+      title: "Mansour and the Donkey"
+      where: "Classic Tales 1단계 · 2–3쪽"
+      alt: "Mansour and the Donkey 펼친 페이지: 시장에서 수박을 파는 Mansour와 짧은 이야기 문장"
   readers:
     - title: "Hello, Goodbye"
       series: "Read and Imagine · Starter"
@@ -41,6 +57,21 @@ brave:
       cover: /assets/images/books/oxford-discover-2.jpg
       cover_h: 279
       ko: "단원마다 큰 질문(Big Question) 하나를 두고, 이야기와 논픽션 글을 읽으며 생각을 영어로 말해요. 숙제는 워크북과 문법책으로 해요."
+  inside:
+    - img: /assets/images/books/inside/brave-textbook.jpg
+      w: 1330
+      h: 856
+      kind: "교재"
+      title: "Oxford Discover 2"
+      where: "Unit 1 읽기 · 10–11쪽"
+      alt: "Oxford Discover 2 Unit 1 읽기 페이지 Amazing Animals: 새, 물고기, 양서류, 포유류 사진과 설명"
+    - img: /assets/images/books/inside/brave-story.jpg
+      w: 1330
+      h: 863
+      kind: "이야기책"
+      title: "The Town Mouse and the Country Mouse"
+      where: "Classic Tales 2단계 · 2–3쪽"
+      alt: "The Town Mouse and the Country Mouse 펼친 페이지: 시골 쥐 집에 놀러 온 도시 쥐 그림과 대화"
   readers:
     - title: "The New Glasses"
       series: "Read and Imagine · Level 1"
@@ -74,6 +105,21 @@ truth:
       cover: /assets/images/books/oxford-discover-3.jpg
       cover_h: 279
       ko: "과학, 사회 같은 주제를 큰 질문으로 열고, 이야기와 논픽션을 함께 읽으며 생각을 영어로 말하고 써요. 숙제는 워크북으로 해요."
+  inside:
+    - img: /assets/images/books/inside/truth-textbook.jpg
+      w: 1330
+      h: 856
+      kind: "교재"
+      title: "Oxford Discover 3"
+      where: "Unit 1 읽기 · 10–11쪽"
+      alt: "Oxford Discover 3 Unit 1 읽기 페이지 Having Fun: 세계의 축제, 스포츠, 가족 행사 사진과 글"
+    - img: /assets/images/books/inside/truth-story.jpg
+      w: 1330
+      h: 942
+      kind: "이야기책"
+      title: "Amazing Minibeasts"
+      where: "Read and Discover 3단계 · 4–5쪽"
+      alt: "Amazing Minibeasts 펼친 페이지: 곤충, 거미류, 지네류, 연체동물 분류 그림과 설명"
   readers:
     - title: "Perseus"
       series: "Dominoes · Quick Starter"
@@ -107,6 +153,21 @@ virtue:
       cover: /assets/images/books/oxford-discover-4.jpg
       cover_h: 279
       ko: "큰 질문 하나로 한 단원을 탐구하며 더 긴 글을 읽고, 근거를 들어 말하고 쓰는 연습을 해요. 숙제는 워크북과 문법책으로 해요."
+  inside:
+    - img: /assets/images/books/inside/virtue-textbook.jpg
+      w: 1330
+      h: 856
+      kind: "교재"
+      title: "Oxford Discover 4"
+      where: "Unit 1 읽기 · 10–11쪽"
+      alt: "Oxford Discover 4 Unit 1 읽기 페이지 Bella's Home: 우주를 동경하는 아이 이야기와 시, 일러스트"
+    - img: /assets/images/books/inside/virtue-story.jpg
+      w: 1330
+      h: 944
+      kind: "이야기책"
+      title: "20,000 Leagues Under the Sea"
+      where: "Dominoes 1단계 · 4–5쪽"
+      alt: "20,000 Leagues Under the Sea 펼친 페이지: 잠수함 안 장면 그림과 이야기 본문"
   readers:
     - title: "The Wrong Trousers"
       series: "Dominoes · Level 1"
@@ -140,6 +201,21 @@ patience:
       cover: /assets/images/books/reading-explorer-1.jpg
       cover_h: 277
       ko: "National Geographic의 사진과 실제 이야기로 자연, 문화, 과학을 읽는 리딩 교재예요. 단원마다 읽기 전략과 생각을 묻는 질문이 함께 있어요."
+  inside:
+    - img: /assets/images/books/inside/patience-textbook.jpg
+      w: 1400
+      h: 896
+      kind: "교재"
+      title: "Reading Explorer 1"
+      where: "Unit 11A · 148–149쪽"
+      alt: "Reading Explorer 1 Unit 11A 펼친 페이지: The Problem with Plastic 읽기 글과 독해 문제"
+    - img: /assets/images/books/inside/patience-story.jpg
+      w: 1330
+      h: 944
+      kind: "이야기책"
+      title: "Typhoon"
+      where: "Dominoes 2단계 · 2–3쪽"
+      alt: "Typhoon 펼친 페이지: 증기선 갑판 장면 그림과 이야기 본문"
   readers:
     - title: "Wayside School Gets a Little Stranger"
       series: "Louis Sachar · Chapter Book"

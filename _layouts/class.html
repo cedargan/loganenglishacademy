@@ -51,6 +51,19 @@ layout: article
 </ul>
 {%- endif %}
 
+{%- if books.inside.size > 0 %}
+<h2>책 속 들여다보기</h2>
+<p class="muted">교재와, 반 수준에 맞는 이야기책의 실제 페이지예요. 출판사가 공개한 샘플 페이지이고, 사진을 누르면 크게 볼 수 있어요.</p>
+<div class="inside-pages">
+  {%- for x in books.inside %}
+  <figure>
+    <a href="{{ x.img | relative_url }}"><img src="{{ x.img | relative_url }}" alt="{{ x.alt }}" width="{{ x.w }}" height="{{ x.h }}" loading="lazy" decoding="async"></a>
+    <figcaption><small>{{ x.kind }}</small><b>{{ x.title }}</b><span>{{ x.where }}</span></figcaption>
+  </figure>
+  {%- endfor %}
+</div>
+{%- endif %}
+
 {%- if cls.roadmap_stage %}
 <h2>로드맵 {{ cls.roadmap_stage }}단계: {{ cls.roadmap_name }} ({{ cls.roadmap_length }})</h2>
 <p>{{ cls.roadmap_text }}</p>
