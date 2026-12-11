@@ -6,22 +6,24 @@
   <title>Reading Library — Logan English Academy</title>
   <meta name="description" content="Listen-along audio for Logan English Academy's graded readers and novels — Oxford Dominoes, Read and Discover, Read and Imagine, Classics Tales and more."/>
   <link rel="icon" type="image/png" href="/assets/images/logo80px.png"/>
-  <meta name="theme-color" content="#1b2b4b"/>
+  <meta name="theme-color" content="#13294b"/>
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="Logan English Academy"/>
   <meta property="og:title" content="Reading Library — Logan English Academy"/>
   <meta property="og:description" content="Listen-along audio for our graded readers and novels — read and listen anywhere."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
   <style>
     /* Face-out design — same tokens as _sass/minima/custom-styles.scss */
     :root {
-      --bg: #ffffff; --card: #ffffff; --wash: #f3f4f8; --border: #e4e7ee;
-      --text: #111a2e; --muted: #596276; --accent: #1b2b4b; --accent-light: #eef1f7;
-      --navy: #1b2b4b; --gold: #f0c35c;
-      --font-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
-      --font-body: "Albert Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --bg: #ffffff; --card: #ffffff; --wash: #e3f2fb; --border: #d8e4ee;
+      --text: #13294b; --muted: #5a6b80; --accent: #0277bd; --accent-light: #e3f2fb;
+      --navy: #13294b; --gold: #ffd60a; --blue: #0277bd; --blue-tint: #7cc4f0; --sky: #e3f2fb; --cream: #fff8db;
+      --font-title: "Logan Bebas", "Noto Sans KR", "Arial Narrow", sans-serif;
+  --font-display: "Logan Nunito", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-body: "Logan Nunito", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
       --gutter: clamp(16px, 3vw, 32px);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -31,25 +33,25 @@
     :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 
     /* ── Site header (canonical; keep identical on every page) ── */
-    .site-header{display:flex;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
+    .site-header{display:flex;flex-wrap:wrap;row-gap:8px;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
     .site-header .site-brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none}
     .site-header img{height:31px;width:auto}
     .site-header .site-name{font-family:var(--font-display);font-size:1.08rem;font-weight:700;letter-spacing:-.01em;color:var(--text);white-space:nowrap}
-    .site-header nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+    .site-header nav{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:6px;align-items:center;gap:4px}
     .site-header nav a{font-weight:500;font-size:.92rem;color:var(--muted);text-decoration:none;padding:8px 13px;border-radius:10px;white-space:nowrap}
     .site-header nav a:hover,.site-header nav a[aria-current=page]{background:var(--wash);color:var(--text)}
     .site-header nav a:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
     .site-header .nav-menu{position:relative;display:flex}
     .site-header .nav-menu>a .chev{width:10px;height:6px;margin-left:5px;vertical-align:1px}
-    .site-header .nav-drop{position:absolute;top:100%;left:0;z-index:60;min-width:250px;margin-top:6px;padding:8px;display:none;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 16px 44px rgba(27,43,75,.16)}
+    .site-header .nav-drop{position:absolute;top:100%;left:0;z-index:60;min-width:250px;margin-top:6px;padding:8px;display:none;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 16px 44px rgba(19, 41, 75,.16)}
     .site-header .nav-drop::before{content:"";position:absolute;top:-8px;left:0;right:0;height:8px}
     .site-header .nav-menu:hover .nav-drop,.site-header .nav-menu:focus-within .nav-drop{display:flex}
     .site-header .nav-drop a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;color:var(--text);font-weight:600;font-size:.92rem}
-    .site-header .nav-drop a .dot{width:10px;height:10px;border-radius:50%;background:var(--cls,var(--navy));flex-shrink:0}
+    
     .site-header .nav-drop a small{margin-left:auto;padding-left:14px;font-weight:500;font-size:.78rem;color:var(--muted)}
     .site-header .nav-drop a.all{justify-content:center;margin-top:4px;padding-top:10px;border-top:1px solid var(--border);border-radius:0 0 10px 10px;color:var(--navy)}
-    @media(max-width:640px){.site-header nav .nav-optional{display:none}.site-header nav a{padding:8px 10px}}
-    @media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%}.site-header nav a{background:var(--wash);color:var(--text)}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
+    @media(max-width:900px){.site-header nav .nav-optional{display:none}.site-header nav a{padding:8px 10px}}@media(max-width:760px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%;justify-content:flex-start}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
+    @media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%;flex-wrap:wrap;row-gap:6px}.site-header nav a{background:var(--wash);color:var(--text);padding:7px 10px}.site-header nav>a,.site-header nav .nav-menu,.site-header nav .nav-menu>a{flex:1 1 auto;justify-content:center;text-align:center}.site-header .site-name{white-space:normal}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
 
     .shell { max-width: 1180px; margin: 0 auto; padding-inline: var(--gutter); }
 
@@ -58,10 +60,10 @@
       margin-top: 16px; border-radius: 28px; background: var(--navy); color: #fff;
       padding: clamp(28px, 4vw, 44px) clamp(22px, 3.5vw, 44px);
     }
-    .page-kicker { font-size: .78rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-    .page-head h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: .95; letter-spacing: -.035em; margin-bottom: 14px; text-wrap: balance; }
+    .page-kicker { font-size: .78rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--blue-tint); margin-bottom: 12px; }
+    .page-head h1 { font-family: var(--font-title); font-weight: 900; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: .95; letter-spacing: .01em; margin-bottom: 14px; text-wrap: balance; font-synthesis: none;}
     .page-lede[lang="ko"] { word-break: keep-all; }
-    .page-lede { color: #c6d0e4; font-size: 1.05rem; line-height: 1.55; max-width: 50ch; }
+    .page-lede { color: #c9dcec; font-size: 1.05rem; line-height: 1.55; max-width: 50ch; }
     @media (max-width: 760px) {
       .page-head { border-radius: 22px; }
     }
@@ -103,7 +105,7 @@
     .series-hdr { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
     .series-hdr::before { content: ""; width: 14px; height: 40px; border-radius: 4px; background: var(--sc); flex-shrink: 0; }
     .series-emoji { display: none; }
-    .series-name { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 1.9rem); letter-spacing: -.03em; line-height: 1.05; }
+    .series-name { font-family: var(--font-title); font-weight: 900; font-size: clamp(1.5rem, 2.6vw, 1.9rem); letter-spacing: .01em; line-height: 1.05; font-synthesis: none;}
     .series-desc { font-size: .92rem; color: var(--muted); margin-top: 3px; }
     .level-label {
       display: inline-flex; align-items: center; gap: 8px; margin: 22px 0 12px; padding: 6px 12px 6px 14px;
@@ -131,6 +133,15 @@
     .book-grid .book-card:nth-child(5n+4) { --pat: linear-gradient(rgba(255,255,255,.1) 1px, transparent 1px) 0 0 / 18px 18px, linear-gradient(90deg, rgba(255,255,255,.1) 1px, transparent 1px) 0 0 / 18px 18px; }
     .book-grid .book-card:nth-child(5n)   { --pat: radial-gradient(circle at 96% 100%, rgba(255,255,255,.22) 0 26%, transparent 26.5%); }
     .book-card-top { display: flex; flex-direction: column; gap: 6px; }
+    /* cards with a cover photo: white card, cover on a sky panel */
+    .book-card.has-cover { justify-content: flex-start; padding: 0 0 12px; background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .book-card.has-cover:hover { border-color: var(--blue); box-shadow: 0 14px 28px -18px rgba(19, 41, 75, .45); }
+    .book-cover { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 5; padding: 14px; background: var(--sky); }
+    .book-cover img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 3px; box-shadow: 0 1px 2px rgba(19, 41, 75, .15), 0 6px 14px rgba(19, 41, 75, .14); }
+    .book-card.has-cover .book-card-top, .book-card.has-cover .book-card-footer { padding: 0 12px; }
+    .book-card.has-cover .book-card-footer { margin-top: auto; }
+    .book-card.has-cover .book-card-top::before { color: var(--muted); opacity: 1; }
+    .book-card.has-cover .arrow { background: var(--sky); color: var(--blue); }
     .book-card-top::before { content: var(--sname, ""); font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
     #s-classics-tales  { --sname: "Classics Tales"; }
     #s-dominoes        { --sname: "Dominoes"; }
@@ -173,6 +184,7 @@
     .footer-nav a { font-weight: 500; font-size: .88rem; text-decoration: none; padding: 7px 13px; border-radius: 10px; background: var(--wash); }
     .footer-nav a:hover { background: var(--accent-light); }
     .footer-copy { max-width: 1180px; margin: 22px auto 0; padding-top: 16px; border-top: 1px solid var(--border); font-size: .82rem; }
+      .footer-brand { min-width: 0; overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
@@ -187,14 +199,15 @@
     <div class="nav-menu">
       <a href="/classes/">Classes<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="nav-drop">
-        <a href="/classes/kind/" style="--cls:#4a7fcb"><span class="dot" aria-hidden="true"></span>Kind<small>파닉스 · 첫 문장</small></a>
-        <a href="/classes/brave/" style="--cls:#c0572a"><span class="dot" aria-hidden="true"></span>Brave<small>초급 · 문장으로 말하기</small></a>
-        <a href="/classes/truth/" style="--cls:#7a5cbf"><span class="dot" aria-hidden="true"></span>Truth<small>초중급 · 짧은 챕터북</small></a>
-        <a href="/classes/virtue/" style="--cls:#2e9e7a"><span class="dot" aria-hidden="true"></span>Virtue<small>중급 · 챕터북 토론</small></a>
-        <a href="/classes/patience/" style="--cls:#b88a10"><span class="dot" aria-hidden="true"></span>Patience<small>중상급 · 원서 토론</small></a>
-        <a class="all" href="/classes/">모든 반 보기 →</a>
+        <a href="/classes/kind/">Kind<small>파닉스 · 첫 문장</small></a>
+        <a href="/classes/brave/">Brave<small>초급 · 문장으로 말하기</small></a>
+        <a href="/classes/truth/">Truth<small>초중급 · 짧은 챕터북</small></a>
+        <a href="/classes/virtue/">Virtue<small>중급 · 챕터북 토론</small></a>
+        <a href="/classes/patience/">Patience<small>중상급 · 원서 토론</small></a>
+        <a class="all" href="/classes/">모든 반 보기</a>
       </div>
     </div>
+    <a href="/blog/">Blog</a>
     <a href="/homework.html">Homework</a>
     <a href="/readingaudio/" aria-current="page">Reading Library</a>
     <a class="nav-optional" href="/about/#contact">Contact</a>
@@ -238,7 +251,8 @@
           <div class="series-desc">Classic folk tales and fairy stories — Levels 1–4</div>
         </div>
       </div><div class="level-label">Level 1</div><div class="book-grid">
-          <a class="book-card" href="classics-tales/level-1/lownu-mends-the-sky.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/lownu-mends-the-sky.html">
+            <span class="book-cover"><img src="/assets/images/books/library/lownu-mends-the-sky.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Lownu Mends the Sky</div>
             </div>
@@ -247,7 +261,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/mansour-and-the-donkey.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/mansour-and-the-donkey.html">
+            <span class="book-cover"><img src="/assets/images/books/library/mansour-and-the-donkey.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Mansour and the Donkey</div>
             </div>
@@ -256,7 +271,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/rumpelstiltskin.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/rumpelstiltskin.html">
+            <span class="book-cover"><img src="/assets/images/books/library/rumpelstiltskin.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Rumpelstiltskin</div>
             </div>
@@ -265,7 +281,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/the-enormous-turnip.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/the-enormous-turnip.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-enormous-turnip.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Enormous Turnip</div>
             </div>
@@ -274,7 +291,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/the-lazy-grasshopper.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/the-lazy-grasshopper.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-lazy-grasshopper.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Lazy Grasshopper</div>
             </div>
@@ -283,7 +301,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/the-little-red-hen.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/the-little-red-hen.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-little-red-hen.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Little Red Hen</div>
             </div>
@@ -292,7 +311,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/the-magic-cooking-pot.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/the-magic-cooking-pot.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-magic-cooking-pot.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Magic Cooking Pot</div>
             </div>
@@ -301,7 +321,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/the-magpie-and-the-milk.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/the-magpie-and-the-milk.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-magpie-and-the-milk.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Magpie and the Milk</div>
             </div>
@@ -310,7 +331,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-1/three-billy-goats.html">
+          <a class="book-card has-cover" href="classics-tales/level-1/three-billy-goats.html">
+            <span class="book-cover"><img src="/assets/images/books/library/three-billy-goats.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Three Billy-Goats</div>
             </div>
@@ -319,7 +341,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 2</div><div class="book-grid">
-          <a class="book-card" href="classics-tales/level-2/jack-and-the-beanstalk.html">
+          <a class="book-card has-cover" href="classics-tales/level-2/jack-and-the-beanstalk.html">
+            <span class="book-cover"><img src="/assets/images/books/library/jack-and-the-beanstalk.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Jack and the Beanstalk</div>
             </div>
@@ -328,7 +351,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-2/king-arthur-and-the-sword.html">
+          <a class="book-card has-cover" href="classics-tales/level-2/king-arthur-and-the-sword.html">
+            <span class="book-cover"><img src="/assets/images/books/library/king-arthur-and-the-sword.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">King Arthur and the Sword</div>
             </div>
@@ -337,7 +361,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-2/the-ginger-bread-man.html">
+          <a class="book-card has-cover" href="classics-tales/level-2/the-ginger-bread-man.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-ginger-bread-man.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Gingerbread Man</div>
             </div>
@@ -346,7 +371,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 3</div><div class="book-grid">
-          <a class="book-card" href="classics-tales/level-3/aladdin.html">
+          <a class="book-card has-cover" href="classics-tales/level-3/aladdin.html">
+            <span class="book-cover"><img src="/assets/images/books/library/aladdin.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Aladdin</div>
             </div>
@@ -355,7 +381,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-3/goldilocks-and-the-three-bears.html">
+          <a class="book-card has-cover" href="classics-tales/level-3/goldilocks-and-the-three-bears.html">
+            <span class="book-cover"><img src="/assets/images/books/library/goldilocks-and-the-three-bears.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Goldilocks and the Three Bears</div>
             </div>
@@ -364,7 +391,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-3/little-red-riding-hood.html">
+          <a class="book-card has-cover" href="classics-tales/level-3/little-red-riding-hood.html">
+            <span class="book-cover"><img src="/assets/images/books/library/little-red-riding-hood.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Little Red Riding Hood</div>
             </div>
@@ -373,7 +401,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-3/mulan.html">
+          <a class="book-card has-cover" href="classics-tales/level-3/mulan.html">
+            <span class="book-cover"><img src="/assets/images/books/library/mulan.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Mulan</div>
             </div>
@@ -382,7 +411,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="classics-tales/level-3/the-heron-and-the-hummingbird.html">
+          <a class="book-card has-cover" href="classics-tales/level-3/the-heron-and-the-hummingbird.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-heron-and-the-hummingbird.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Heron and the Hummingbird</div>
             </div>
@@ -391,7 +421,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 4</div><div class="book-grid">
-          <a class="book-card" href="classics-tales/level-4/don-quixote-adventures-of-a-spanish-knight.html">
+          <a class="book-card has-cover" href="classics-tales/level-4/don-quixote-adventures-of-a-spanish-knight.html">
+            <span class="book-cover"><img src="/assets/images/books/library/don-quixote-adventures-of-a-spanish-knight.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Don Quixote: Adventures of a Spanish Knight</div>
             </div>
@@ -408,7 +439,8 @@
           <div class="series-desc">Oxford Dominoes graded readers — Quick Starter to Level 3</div>
         </div>
       </div><div class="level-label">Level 1</div><div class="book-grid">
-          <a class="book-card" href="dominoes/level-1/football-forever.html">
+          <a class="book-card has-cover" href="dominoes/level-1/football-forever.html">
+            <span class="book-cover"><img src="/assets/images/books/library/football-forever.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Football Forever</div>
             </div>
@@ -417,7 +449,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/frankenstein.html">
+          <a class="book-card has-cover" href="dominoes/level-1/frankenstein.html">
+            <span class="book-cover"><img src="/assets/images/books/library/frankenstein.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Frankenstein</div>
             </div>
@@ -426,7 +459,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/hamlet.html">
+          <a class="book-card has-cover" href="dominoes/level-1/hamlet.html">
+            <span class="book-cover"><img src="/assets/images/books/library/hamlet.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Hamlet</div>
             </div>
@@ -435,7 +469,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/jakes-parrot.html">
+          <a class="book-card has-cover" href="dominoes/level-1/jakes-parrot.html">
+            <span class="book-cover"><img src="/assets/images/books/library/jakes-parrot.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Jake's Parrot</div>
             </div>
@@ -444,7 +479,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/journey-to-the-west.html">
+          <a class="book-card has-cover" href="dominoes/level-1/journey-to-the-west.html">
+            <span class="book-cover"><img src="/assets/images/books/library/journey-to-the-west.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Journey to the West</div>
             </div>
@@ -453,7 +489,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/macbeth.html">
+          <a class="book-card has-cover" href="dominoes/level-1/macbeth.html">
+            <span class="book-cover"><img src="/assets/images/books/library/macbeth.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Macbeth</div>
             </div>
@@ -462,7 +499,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/peter-pan.html">
+          <a class="book-card has-cover" href="dominoes/level-1/peter-pan.html">
+            <span class="book-cover"><img src="/assets/images/books/library/peter-pan.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Peter Pan</div>
             </div>
@@ -471,7 +509,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/pollyanna.html">
+          <a class="book-card has-cover" href="dominoes/level-1/pollyanna.html">
+            <span class="book-cover"><img src="/assets/images/books/library/pollyanna.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Pollyanna</div>
             </div>
@@ -480,7 +519,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-curse-of-the-mummy.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-curse-of-the-mummy.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-curse-of-the-mummy.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Curse of the Mummy</div>
             </div>
@@ -489,7 +529,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-jungle-book.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-jungle-book.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-jungle-book.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Jungle Book</div>
             </div>
@@ -498,7 +539,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-real-mccoy-and-other-ghost-stories.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-real-mccoy-and-other-ghost-stories.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-real-mccoy-and-other-ghost-stories.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Real McCoy and Other Ghost Stories</div>
             </div>
@@ -507,7 +549,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-swiss-family-robinson.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-swiss-family-robinson.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-swiss-family-robinson.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Swiss Family Robinson</div>
             </div>
@@ -516,7 +559,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-teacher-s-secret-and-other-folk-tales.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-teacher-s-secret-and-other-folk-tales.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-teacher-s-secret-and-other-folk-tales.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Teacher's Secret and Other Folk Tales</div>
             </div>
@@ -525,7 +569,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/the-wrong-trousers.html">
+          <a class="book-card has-cover" href="dominoes/level-1/the-wrong-trousers.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-wrong-trousers.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Wrong Trousers</div>
             </div>
@@ -534,7 +579,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-1/twenty-thousand-leagues-under-the-sea.html">
+          <a class="book-card has-cover" href="dominoes/level-1/twenty-thousand-leagues-under-the-sea.html">
+            <span class="book-cover"><img src="/assets/images/books/library/twenty-thousand-leagues-under-the-sea.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Twenty Thousand Leagues Under the Sea</div>
             </div>
@@ -543,7 +589,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 2</div><div class="book-grid">
-          <a class="book-card" href="dominoes/level-2/a-close-shave.html">
+          <a class="book-card has-cover" href="dominoes/level-2/a-close-shave.html">
+            <span class="book-cover"><img src="/assets/images/books/library/a-close-shave.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">A Close Shave</div>
             </div>
@@ -552,7 +599,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/ariadnes-story.html">
+          <a class="book-card has-cover" href="dominoes/level-2/ariadnes-story.html">
+            <span class="book-cover"><img src="/assets/images/books/library/ariadnes-story.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Ariadne's Story</div>
             </div>
@@ -561,7 +609,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/eight-great-american-tales.html">
+          <a class="book-card has-cover" href="dominoes/level-2/eight-great-american-tales.html">
+            <span class="book-cover"><img src="/assets/images/books/library/eight-great-american-tales.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Eight Great American Tales</div>
             </div>
@@ -570,7 +619,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/jemma-s-jungle-adventure.html">
+          <a class="book-card has-cover" href="dominoes/level-2/jemma-s-jungle-adventure.html">
+            <span class="book-cover"><img src="/assets/images/books/library/jemma-s-jungle-adventure.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Jemma's Jungle Adventure</div>
             </div>
@@ -579,7 +629,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/lord-arthur-saviles-crime-and-other-stories.html">
+          <a class="book-card has-cover" href="dominoes/level-2/lord-arthur-saviles-crime-and-other-stories.html">
+            <span class="book-cover"><img src="/assets/images/books/library/lord-arthur-saviles-crime-and-other-stories.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Lord Arthur Savile's Crime and Other Stories</div>
             </div>
@@ -588,7 +639,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/nicholas-nickleby.html">
+          <a class="book-card has-cover" href="dominoes/level-2/nicholas-nickleby.html">
+            <span class="book-cover"><img src="/assets/images/books/library/nicholas-nickleby.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Nicholas Nickleby</div>
             </div>
@@ -597,7 +649,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/sara-dixon-teen-detective.html">
+          <a class="book-card has-cover" href="dominoes/level-2/sara-dixon-teen-detective.html">
+            <span class="book-cover"><img src="/assets/images/books/library/sara-dixon-teen-detective.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Sara Dixon Teen Detective</div>
             </div>
@@ -606,7 +659,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/the-drive-to-dubai.html">
+          <a class="book-card has-cover" href="dominoes/level-2/the-drive-to-dubai.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-drive-to-dubai.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Drive to Dubai</div>
             </div>
@@ -615,7 +669,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-2/v-is-for-vampire.html">
+          <a class="book-card has-cover" href="dominoes/level-2/v-is-for-vampire.html">
+            <span class="book-cover"><img src="/assets/images/books/library/v-is-for-vampire.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">V is for Vampire</div>
             </div>
@@ -625,7 +680,8 @@
             </div>
 
           </a></div><div class="level-label">Level 3</div><div class="book-grid">
-          <a class="book-card" href="dominoes/level-3/hard-times.html">
+          <a class="book-card has-cover" href="dominoes/level-3/hard-times.html">
+            <span class="book-cover"><img src="/assets/images/books/library/hard-times.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Hard Times</div>
             </div>
@@ -634,7 +690,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/mansfield-park.html">
+          <a class="book-card has-cover" href="dominoes/level-3/mansfield-park.html">
+            <span class="book-cover"><img src="/assets/images/books/library/mansfield-park.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Mansfield Park</div>
             </div>
@@ -643,7 +700,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/revolution.html">
+          <a class="book-card has-cover" href="dominoes/level-3/revolution.html">
+            <span class="book-cover"><img src="/assets/images/books/library/revolution.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Revolution</div>
             </div>
@@ -652,7 +710,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/sherlock-holmes-the-sign-of-four.html">
+          <a class="book-card has-cover" href="dominoes/level-3/sherlock-holmes-the-sign-of-four.html">
+            <span class="book-cover"><img src="/assets/images/books/library/sherlock-holmes-the-sign-of-four.jpg" alt="" width="300" height="426" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Sherlock Holmes: The Sign of Four</div>
             </div>
@@ -661,7 +720,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/the-count-of-monte-cristo.html">
+          <a class="book-card has-cover" href="dominoes/level-3/the-count-of-monte-cristo.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-count-of-monte-cristo.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Count of Monte Cristo</div>
             </div>
@@ -670,7 +730,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/the-curious-case-of-benjamin-button.html">
+          <a class="book-card has-cover" href="dominoes/level-3/the-curious-case-of-benjamin-button.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-curious-case-of-benjamin-button.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Curious Case of Benjamin Button</div>
             </div>
@@ -679,7 +740,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/level-3/the-secret-agent.html">
+          <a class="book-card has-cover" href="dominoes/level-3/the-secret-agent.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-secret-agent.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Secret Agent</div>
             </div>
@@ -688,7 +750,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-         <a class="book-card" href="dominoes/level-3/conan-the-barbarian-red-nails.html">
+         <a class="book-card has-cover" href="dominoes/level-3/conan-the-barbarian-red-nails.html">
+            <span class="book-cover"><img src="/assets/images/books/library/conan-the-barbarian-red-nails.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Conan the Barbarian: Red Nails</div>
             </div>
@@ -698,7 +761,8 @@
             </div>
           </a>
         </div><div class="level-label">Quickstarter</div><div class="book-grid">
-          <a class="book-card" href="dominoes/quickstarter/ali-baba-and-the-forty-thieves.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/ali-baba-and-the-forty-thieves.html">
+            <span class="book-cover"><img src="/assets/images/books/library/ali-baba-and-the-forty-thieves.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Ali Baba and the Forty Thieves</div>
             </div>
@@ -707,7 +771,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/crying-wolf.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/crying-wolf.html">
+            <span class="book-cover"><img src="/assets/images/books/library/crying-wolf.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Crying Wolf</div>
             </div>
@@ -716,7 +781,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/lisa-s-song.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/lisa-s-song.html">
+            <span class="book-cover"><img src="/assets/images/books/library/lisa-s-song.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Lisa's Song</div>
             </div>
@@ -725,7 +791,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/merlin.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/merlin.html">
+            <span class="book-cover"><img src="/assets/images/books/library/merlin.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Merlin</div>
             </div>
@@ -734,7 +801,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/the-little-match-girl.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/the-little-match-girl.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-little-match-girl.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Little Match Girl</div>
             </div>
@@ -743,7 +811,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/the-lost-world.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/the-lost-world.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-lost-world.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Lost World</div>
             </div>
@@ -752,7 +821,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/the-skateboarder.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/the-skateboarder.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-skateboarder.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Skateboarder</div>
             </div>
@@ -761,7 +831,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/the-sorcerer-s-apprentice.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/the-sorcerer-s-apprentice.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-sorcerer-s-apprentice.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Sorcerer's Apprentice</div>
             </div>
@@ -770,7 +841,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/troy.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/troy.html">
+            <span class="book-cover"><img src="/assets/images/books/library/troy.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Troy</div>
             </div>
@@ -779,7 +851,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/zombie-attack.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/zombie-attack.html">
+            <span class="book-cover"><img src="/assets/images/books/library/zombie-attack.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Zombie Attack</div>
             </div>
@@ -788,7 +861,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-        <a class="book-card" href="dominoes/quickstarter/perseus-2.html">
+        <a class="book-card has-cover" href="dominoes/quickstarter/perseus-2.html">
+            <span class="book-cover"><img src="/assets/images/books/library/perseus-2.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Perseus</div>
             </div>
@@ -797,7 +871,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/quickstarter/pebbles-on-the-beach.html">
+          <a class="book-card has-cover" href="dominoes/quickstarter/pebbles-on-the-beach.html">
+            <span class="book-cover"><img src="/assets/images/books/library/pebbles-on-the-beach.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Pebbles on the Beach</div>
             </div>
@@ -806,7 +881,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-           <a class="book-card" href="dominoes/quickstarter/the-selfish-giant.html">
+           <a class="book-card has-cover" href="dominoes/quickstarter/the-selfish-giant.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-selfish-giant.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Selfish Giant</div>
             </div>
@@ -816,7 +892,8 @@
             </div>
           </a>
         </div><div class="level-label">Starter</div><div class="book-grid">
-          <a class="book-card" href="dominoes/starter/around-the-world-in-eighty-day.html">
+          <a class="book-card has-cover" href="dominoes/starter/around-the-world-in-eighty-day.html">
+            <span class="book-cover"><img src="/assets/images/books/library/around-the-world-in-eighty-day.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Around the World in Eighty Days</div>
             </div>
@@ -825,7 +902,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/changing-places.html">
+          <a class="book-card has-cover" href="dominoes/starter/changing-places.html">
+            <span class="book-cover"><img src="/assets/images/books/library/changing-places.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Changing Places</div>
             </div>
@@ -834,7 +912,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/journey-to-the-centre-of-the-earth.html">
+          <a class="book-card has-cover" href="dominoes/starter/journey-to-the-centre-of-the-earth.html">
+            <span class="book-cover"><img src="/assets/images/books/library/journey-to-the-centre-of-the-earth.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Journey to the Centre of the Earth</div>
             </div>
@@ -843,7 +922,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/kidnap.html">
+          <a class="book-card has-cover" href="dominoes/starter/kidnap.html">
+            <span class="book-cover"><img src="/assets/images/books/library/kidnap.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Kidnap!</div>
             </div>
@@ -852,7 +932,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/rip-van-winkle-the-legend-of-sleepy-hollow.html">
+          <a class="book-card has-cover" href="dominoes/starter/rip-van-winkle-the-legend-of-sleepy-hollow.html">
+            <span class="book-cover"><img src="/assets/images/books/library/rip-van-winkle-the-legend-of-sleepy-hollow.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Rip Van Winkle &amp; The Legend of Sleepy Hollow</div>
             </div>
@@ -861,7 +942,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/sherlock-holmes-the-speckled-band.html">
+          <a class="book-card has-cover" href="dominoes/starter/sherlock-holmes-the-speckled-band.html">
+            <span class="book-cover"><img src="/assets/images/books/library/sherlock-holmes-the-speckled-band.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Sherlock Holmes: The Speckled Band</div>
             </div>
@@ -870,7 +952,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/the-big-story.html">
+          <a class="book-card has-cover" href="dominoes/starter/the-big-story.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-big-story.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Big Story</div>
             </div>
@@ -879,7 +962,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/the-happy-prince.html">
+          <a class="book-card has-cover" href="dominoes/starter/the-happy-prince.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-happy-prince.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Happy Prince</div>
             </div>
@@ -888,7 +972,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/the-reigate-puzzle.html">
+          <a class="book-card has-cover" href="dominoes/starter/the-reigate-puzzle.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-reigate-puzzle.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Reigate Puzzle</div>
             </div>
@@ -897,7 +982,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="dominoes/starter/the-tempest.html">
+          <a class="book-card has-cover" href="dominoes/starter/the-tempest.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-tempest.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Tempest</div>
             </div>
@@ -914,7 +1000,8 @@
           <div class="series-desc">Oxford Read and Discover non-fiction readers — Levels 1–5</div>
         </div>
       </div><div class="level-label">Level 1</div><div class="book-grid">
-          <a class="book-card" href="readanddiscover/level-1/at-the-beach.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/at-the-beach.html">
+            <span class="book-cover"><img src="/assets/images/books/library/at-the-beach.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">At the Beach</div>
             </div>
@@ -923,7 +1010,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/in-the-sky.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/in-the-sky.html">
+            <span class="book-cover"><img src="/assets/images/books/library/in-the-sky.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">In the Sky</div>
             </div>
@@ -932,7 +1020,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/schools.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/schools.html">
+            <span class="book-cover"><img src="/assets/images/books/library/schools.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Schools</div>
             </div>
@@ -941,7 +1030,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/trees.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/trees.html">
+            <span class="book-cover"><img src="/assets/images/books/library/trees.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Trees</div>
             </div>
@@ -950,7 +1040,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/wheels.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/wheels.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wheels.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wheels</div>
             </div>
@@ -959,7 +1050,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/wild-cats.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/wild-cats.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wild-cats.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wild Cats</div>
             </div>
@@ -968,7 +1060,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-1/young-animals.html">
+          <a class="book-card has-cover" href="readanddiscover/level-1/young-animals.html">
+            <span class="book-cover"><img src="/assets/images/books/library/young-animals.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Young Animals</div>
             </div>
@@ -977,7 +1070,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 2</div><div class="book-grid">
-          <a class="book-card" href="readanddiscover/level-2/cities.html">
+          <a class="book-card has-cover" href="readanddiscover/level-2/cities.html">
+            <span class="book-cover"><img src="/assets/images/books/library/cities.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Cities</div>
             </div>
@@ -986,7 +1080,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-2/earth.html">
+          <a class="book-card has-cover" href="readanddiscover/level-2/earth.html">
+            <span class="book-cover"><img src="/assets/images/books/library/earth.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Earth</div>
             </div>
@@ -995,7 +1090,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-2/jobs.html">
+          <a class="book-card has-cover" href="readanddiscover/level-2/jobs.html">
+            <span class="book-cover"><img src="/assets/images/books/library/jobs.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Jobs</div>
             </div>
@@ -1004,7 +1100,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 3</div><div class="book-grid">
-          <a class="book-card" href="readanddiscover/level-3/amazing-minibeasts.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/amazing-minibeasts.html">
+            <span class="book-cover"><img src="/assets/images/books/library/amazing-minibeasts.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Amazing Minibeasts</div>
             </div>
@@ -1013,7 +1110,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/free-time-around-the-world.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/free-time-around-the-world.html">
+            <span class="book-cover"><img src="/assets/images/books/library/free-time-around-the-world.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Free Time Around the World</div>
             </div>
@@ -1022,7 +1120,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/how-we-make-products.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/how-we-make-products.html">
+            <span class="book-cover"><img src="/assets/images/books/library/how-we-make-products.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">How We Make Products</div>
             </div>
@@ -1031,7 +1130,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/life-in-rainforests.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/life-in-rainforests.html">
+            <span class="book-cover"><img src="/assets/images/books/library/life-in-rainforests.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Life in Rainforests</div>
             </div>
@@ -1040,7 +1140,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/sound-and-music.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/sound-and-music.html">
+            <span class="book-cover"><img src="/assets/images/books/library/sound-and-music.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Sound and Music</div>
             </div>
@@ -1049,7 +1150,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/super-structures.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/super-structures.html">
+            <span class="book-cover"><img src="/assets/images/books/library/super-structures.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Super Structures</div>
             </div>
@@ -1058,7 +1160,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/wonderful-water.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/wonderful-water.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wonderful-water.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wonderful Water</div>
             </div>
@@ -1067,7 +1170,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-3/your-five-senses.html">
+          <a class="book-card has-cover" href="readanddiscover/level-3/your-five-senses.html">
+            <span class="book-cover"><img src="/assets/images/books/library/your-five-senses.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Your Five Senses</div>
             </div>
@@ -1076,7 +1180,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 4</div><div class="book-grid">
-          <a class="book-card" href="readanddiscover/level-4/all-about-desert-life.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/all-about-desert-life.html">
+            <span class="book-cover"><img src="/assets/images/books/library/all-about-desert-life.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">All About Desert Life</div>
             </div>
@@ -1085,7 +1190,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/all-about-ocean-life.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/all-about-ocean-life.html">
+            <span class="book-cover"><img src="/assets/images/books/library/all-about-ocean-life.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">All About Ocean Life</div>
             </div>
@@ -1094,7 +1200,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/all-about-plants.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/all-about-plants.html">
+            <span class="book-cover"><img src="/assets/images/books/library/all-about-plants.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">All About Plants</div>
             </div>
@@ -1103,7 +1210,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/animals-at-night.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/animals-at-night.html">
+            <span class="book-cover"><img src="/assets/images/books/library/animals-at-night.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Animals at Night</div>
             </div>
@@ -1112,7 +1220,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/animals-in-art.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/animals-in-art.html">
+            <span class="book-cover"><img src="/assets/images/books/library/animals-in-art.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Animals in Art</div>
             </div>
@@ -1121,7 +1230,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/animals-in-the-air.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/animals-in-the-air.html">
+            <span class="book-cover"><img src="/assets/images/books/library/animals-in-the-air.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Animals in the Air</div>
             </div>
@@ -1130,7 +1240,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/how-to-stay-healthy.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/how-to-stay-healthy.html">
+            <span class="book-cover"><img src="/assets/images/books/library/how-to-stay-healthy.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">How to Stay Healthy</div>
             </div>
@@ -1139,7 +1250,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/incredible-earth.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/incredible-earth.html">
+            <span class="book-cover"><img src="/assets/images/books/library/incredible-earth.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Incredible Earth</div>
             </div>
@@ -1148,7 +1260,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/why-we-recycle.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/why-we-recycle.html">
+            <span class="book-cover"><img src="/assets/images/books/library/why-we-recycle.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Why We Recycle</div>
             </div>
@@ -1157,7 +1270,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-4/wonders-of-the-past.html">
+          <a class="book-card has-cover" href="readanddiscover/level-4/wonders-of-the-past.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wonders-of-the-past.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wonders of the Past</div>
             </div>
@@ -1166,7 +1280,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 5</div><div class="book-grid">
-          <a class="book-card" href="readanddiscover/level-5/all-about-islands.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/all-about-islands.html">
+            <span class="book-cover"><img src="/assets/images/books/library/all-about-islands.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">All About Islands</div>
             </div>
@@ -1175,7 +1290,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/animal-life-cycles.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/animal-life-cycles.html">
+            <span class="book-cover"><img src="/assets/images/books/library/animal-life-cycles.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Animal Life Cycles</div>
             </div>
@@ -1184,7 +1300,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/exploring-our-world.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/exploring-our-world.html">
+            <span class="book-cover"><img src="/assets/images/books/library/exploring-our-world.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Exploring Our World</div>
             </div>
@@ -1193,7 +1310,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/homes-around-the-world.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/homes-around-the-world.html">
+            <span class="book-cover"><img src="/assets/images/books/library/homes-around-the-world.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Homes Around the World</div>
             </div>
@@ -1202,7 +1320,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/machines-then-and-now.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/machines-then-and-now.html">
+            <span class="book-cover"><img src="/assets/images/books/library/machines-then-and-now.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Machines Then and Now</div>
             </div>
@@ -1211,7 +1330,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/materials-to-products.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/materials-to-products.html">
+            <span class="book-cover"><img src="/assets/images/books/library/materials-to-products.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Materials to Products</div>
             </div>
@@ -1220,7 +1340,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/medicine-then-and-now.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/medicine-then-and-now.html">
+            <span class="book-cover"><img src="/assets/images/books/library/medicine-then-and-now.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Medicine Then and Now</div>
             </div>
@@ -1229,7 +1350,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/our-world-in-art.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/our-world-in-art.html">
+            <span class="book-cover"><img src="/assets/images/books/library/our-world-in-art.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Our World in Art</div>
             </div>
@@ -1238,7 +1360,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/transportation-then-and-now.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/transportation-then-and-now.html">
+            <span class="book-cover"><img src="/assets/images/books/library/transportation-then-and-now.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Transportation Then and Now</div>
             </div>
@@ -1247,7 +1370,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readanddiscover/level-5/wild-weather.html">
+          <a class="book-card has-cover" href="readanddiscover/level-5/wild-weather.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wild-weather.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wild Weather</div>
             </div>
@@ -1264,7 +1388,8 @@
           <div class="series-desc">Oxford Read and Imagine fiction readers — Beginner, Starter and Levels 1–3</div>
         </div>
       </div><div class="level-label">Beginner</div><div class="book-grid">
-          <a class="book-card" href="readandimagine/beginner/a-nice-book-audio-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/a-nice-book-audio-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/a-nice-book-audio-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">A Nice Book</div>
             </div>
@@ -1273,7 +1398,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/a-rainy-day.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/a-rainy-day.html">
+            <span class="book-cover"><img src="/assets/images/books/library/a-rainy-day.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">A Rainy Day</div>
             </div>
@@ -1282,7 +1408,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/i-can-see-you-us.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/i-can-see-you-us.html">
+            <span class="book-cover"><img src="/assets/images/books/library/i-can-see-you-us.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">I Can See You</div>
             </div>
@@ -1291,7 +1418,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/i-can-see-you-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/i-can-see-you-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/i-can-see-you-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">I Can See You</div>
             </div>
@@ -1300,7 +1428,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/i-m-sorry.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/i-m-sorry.html">
+            <span class="book-cover"><img src="/assets/images/books/library/i-m-sorry.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">I'm Sorry</div>
             </div>
@@ -1309,7 +1438,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/in-the-snow-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/in-the-snow-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/in-the-snow-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">In the Snow</div>
             </div>
@@ -1318,7 +1448,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/crocodile-in-the-house.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/crocodile-in-the-house.html">
+            <span class="book-cover"><img src="/assets/images/books/library/crocodile-in-the-house.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Crocodile in the House</div>
             </div>
@@ -1327,7 +1458,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/it-s-hot.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/it-s-hot.html">
+            <span class="book-cover"><img src="/assets/images/books/library/it-s-hot.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">It's Hot</div>
             </div>
@@ -1336,7 +1468,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/beginner/the-cake-machine.html">
+          <a class="book-card has-cover" href="readandimagine/beginner/the-cake-machine.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-cake-machine.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Cake Machine</div>
             </div>
@@ -1346,7 +1479,8 @@
             </div>
           </a></div><div class="level-label">Level 1</div><div class="book-grid">
 
-          <a class="book-card" href="readandimagine/level1/bens-big-swim.html">
+          <a class="book-card has-cover" href="readandimagine/level1/bens-big-swim.html">
+            <span class="book-cover"><img src="/assets/images/books/library/bens-big-swim.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Ben's Big Swim</div>
             </div>
@@ -1355,7 +1489,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/clunk-in-space.html">
+          <a class="book-card has-cover" href="readandimagine/level1/clunk-in-space.html">
+            <span class="book-cover"><img src="/assets/images/books/library/clunk-in-space.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Clunk in Space</div>
             </div>
@@ -1364,7 +1499,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/monkeys-in-school.html">
+          <a class="book-card has-cover" href="readandimagine/level1/monkeys-in-school.html">
+            <span class="book-cover"><img src="/assets/images/books/library/monkeys-in-school.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Monkeys in School</div>
             </div>
@@ -1373,7 +1509,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/on-thin-ice.html">
+          <a class="book-card has-cover" href="readandimagine/level1/on-thin-ice.html">
+            <span class="book-cover"><img src="/assets/images/books/library/on-thin-ice.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">On Thin Ice</div>
             </div>
@@ -1382,7 +1519,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/rainforest-rescue.html">
+          <a class="book-card has-cover" href="readandimagine/level1/rainforest-rescue.html">
+            <span class="book-cover"><img src="/assets/images/books/library/rainforest-rescue.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Rainforest Rescue</div>
             </div>
@@ -1391,7 +1529,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/robbers-at-the-museum.html">
+          <a class="book-card has-cover" href="readandimagine/level1/robbers-at-the-museum.html">
+            <span class="book-cover"><img src="/assets/images/books/library/robbers-at-the-museum.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Robbers at the Museum</div>
             </div>
@@ -1400,7 +1539,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/the-new-glasses.html">
+          <a class="book-card has-cover" href="readandimagine/level1/the-new-glasses.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-new-glasses.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The New Glasses</div>
             </div>
@@ -1409,7 +1549,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/the-snow-tigers.html">
+          <a class="book-card has-cover" href="readandimagine/level1/the-snow-tigers.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-snow-tigers.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Snow Tigers</div>
             </div>
@@ -1418,7 +1559,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/the-treehouse.html">
+          <a class="book-card has-cover" href="readandimagine/level1/the-treehouse.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-treehouse.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Treehouse</div>
             </div>
@@ -1427,7 +1569,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level1/too-fast.html">
+          <a class="book-card has-cover" href="readandimagine/level1/too-fast.html">
+            <span class="book-cover"><img src="/assets/images/books/library/too-fast.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Too Fast</div>
             </div>
@@ -1436,7 +1579,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Level 2</div><div class="book-grid">
-          <a class="book-card" href="readandimagine/level2/readandimagine2-can-you-see-lions.html">
+          <a class="book-card has-cover" href="readandimagine/level2/readandimagine2-can-you-see-lions.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine2-can-you-see-lions.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Can You See Lions?</div>
             </div>
@@ -1445,7 +1589,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level2/readandimagine2-clunks-new-job.html">
+          <a class="book-card has-cover" href="readandimagine/level2/readandimagine2-clunks-new-job.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine2-clunks-new-job.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Clunk's New Job</div>
             </div>
@@ -1454,7 +1599,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level2/clunk-in-the-clouds.html">
+          <a class="book-card has-cover" href="readandimagine/level2/clunk-in-the-clouds.html">
+            <span class="book-cover"><img src="/assets/images/books/library/clunk-in-the-clouds.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Clunk in the Clouds</div>
             </div>
@@ -1463,7 +1609,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level2/readandimagine2-in-the-big-city.html">
+          <a class="book-card has-cover" href="readandimagine/level2/readandimagine2-in-the-big-city.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine2-in-the-big-city.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">In the Big City</div>
             </div>
@@ -1472,7 +1619,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level2/readandimagine2-the-big-storm.html">
+          <a class="book-card has-cover" href="readandimagine/level2/readandimagine2-the-big-storm.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine2-the-big-storm.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Big Storm</div>
             </div>
@@ -1481,7 +1629,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-         <a class="book-card" href="readandimagine/level2/the-race.html">
+         <a class="book-card has-cover" href="readandimagine/level2/the-race.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-race.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Race</div>
             </div>
@@ -1491,7 +1640,8 @@
             </div>
           </a>
         </div><div class="level-label">Level 3</div><div class="book-grid">
-          <a class="book-card" href="readandimagine/level3/a-shadow-on-the-park.html">
+          <a class="book-card has-cover" href="readandimagine/level3/a-shadow-on-the-park.html">
+            <span class="book-cover"><img src="/assets/images/books/library/a-shadow-on-the-park.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">A Shadow on the Park</div>
             </div>
@@ -1500,7 +1650,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/danger-in-the-rainforest.html">
+          <a class="book-card has-cover" href="readandimagine/level3/danger-in-the-rainforest.html">
+            <span class="book-cover"><img src="/assets/images/books/library/danger-in-the-rainforest.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Danger in the Rainforest</div>
             </div>
@@ -1509,7 +1660,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/fear-at-the-festival.html">
+          <a class="book-card has-cover" href="readandimagine/level3/fear-at-the-festival.html">
+            <span class="book-cover"><img src="/assets/images/books/library/fear-at-the-festival.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Fear at the Festival</div>
             </div>
@@ -1518,7 +1670,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/get-us-out-of-here.html">
+          <a class="book-card has-cover" href="readandimagine/level3/get-us-out-of-here.html">
+            <span class="book-cover"><img src="/assets/images/books/library/get-us-out-of-here.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Get Us Out of Here</div>
             </div>
@@ -1527,7 +1680,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/high-water.html">
+          <a class="book-card has-cover" href="readandimagine/level3/high-water.html">
+            <span class="book-cover"><img src="/assets/images/books/library/high-water.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">High Water</div>
             </div>
@@ -1536,7 +1690,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/level3-danger-bugs.html">
+          <a class="book-card has-cover" href="readandimagine/level3/level3-danger-bugs.html">
+            <span class="book-cover"><img src="/assets/images/books/library/level3-danger-bugs.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Danger Bugs</div>
             </div>
@@ -1545,7 +1700,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/readandimagine3-soccer-in-the-street-all-american.html">
+          <a class="book-card has-cover" href="readandimagine/level3/readandimagine3-soccer-in-the-street-all-american.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine3-soccer-in-the-street-all-american.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Soccer in the Street</div>
             </div>
@@ -1554,7 +1710,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/readandimagine3-the-new-sound-all-american.html">
+          <a class="book-card has-cover" href="readandimagine/level3/readandimagine3-the-new-sound-all-american.html">
+            <span class="book-cover"><img src="/assets/images/books/library/readandimagine3-the-new-sound-all-american.jpg" alt="" width="300" height="416" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The New Sound</div>
             </div>
@@ -1563,7 +1720,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/level3/the-game.html">
+          <a class="book-card has-cover" href="readandimagine/level3/the-game.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-game.jpg" alt="" width="300" height="425" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The Game</div>
             </div>
@@ -1572,7 +1730,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a></div><div class="level-label">Starter</div><div class="book-grid">
-          <a class="book-card" href="readandimagine/starter/at-the-zoo-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/starter/at-the-zoo-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/at-the-zoo-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">At the Zoo</div>
             </div>
@@ -1581,7 +1740,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/clunk-draws-a-picture-us.html">
+          <a class="book-card has-cover" href="readandimagine/starter/clunk-draws-a-picture-us.html">
+            <span class="book-cover"><img src="/assets/images/books/library/clunk-draws-a-picture-us.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Clunk Draws a Picture</div>
             </div>
@@ -1590,7 +1750,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/hello-clunk-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/starter/hello-clunk-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/hello-clunk-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Hello, Clunk</div>
             </div>
@@ -1599,7 +1760,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/hello-goodbye-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/starter/hello-goodbye-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/hello-goodbye-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Hello, Goodbye</div>
             </div>
@@ -1608,7 +1770,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/one-two-three-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/starter/one-two-three-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/one-two-three-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">One, Two, Three</div>
             </div>
@@ -1617,7 +1780,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/rosies-teddy-bear-us-english.html">
+          <a class="book-card has-cover" href="readandimagine/starter/rosies-teddy-bear-us-english.html">
+            <span class="book-cover"><img src="/assets/images/books/library/rosies-teddy-bear-us-english.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Rosie's Teddy Bear</div>
             </div>
@@ -1626,7 +1790,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/the-new-dinosaur-audio-us.html">
+          <a class="book-card has-cover" href="readandimagine/starter/the-new-dinosaur-audio-us.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-new-dinosaur-audio-us.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The New Dinosaur</div>
             </div>
@@ -1635,7 +1800,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="readandimagine/starter/wheres-my-hat-us.html">
+          <a class="book-card has-cover" href="readandimagine/starter/wheres-my-hat-us.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wheres-my-hat-us.jpg" alt="" width="300" height="391" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Where's My Hat?</div>
             </div>
@@ -1652,7 +1818,8 @@
           <div class="series-desc">Come visit Mrs. Jewls class in the thirtieth story of Wayside School.</div>
         </div>
       </div><div class="level-label">Wayside School</div><div class="book-grid">
-          <a class="book-card" href="waysideschool/sideways-stories-from-wayside-school.html">
+          <a class="book-card has-cover" href="waysideschool/sideways-stories-from-wayside-school.html">
+            <span class="book-cover"><img src="/assets/images/books/library/sideways-stories-from-wayside-school.jpg" alt="" width="300" height="446" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Sideways Stories from Wayside School</div>
             </div>
@@ -1661,7 +1828,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="waysideschool/wayside-school-is-falling-down.html">
+          <a class="book-card has-cover" href="waysideschool/wayside-school-is-falling-down.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wayside-school-is-falling-down.jpg" alt="" width="300" height="446" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wayside School Is Falling Down</div>
             </div>
@@ -1670,7 +1838,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="waysideschool/wayside-school-gets-a-little-stranger.html">
+          <a class="book-card has-cover" href="waysideschool/wayside-school-gets-a-little-stranger.html">
+            <span class="book-cover"><img src="/assets/images/books/library/wayside-school-gets-a-little-stranger.jpg" alt="" width="300" height="446" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Wayside School Gets a Little Stranger</div>
             </div>
@@ -1687,7 +1856,8 @@
           <div class="series-desc">Additional books and audio resources</div>
         </div>
       </div><div class="level-label">Other</div><div class="book-grid">
-          <a class="book-card" href="hatchet.html">
+          <a class="book-card has-cover" href="hatchet.html">
+            <span class="book-cover"><img src="/assets/images/books/library/hatchet.jpg" alt="" width="300" height="446" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">Hatchet</div>
             </div>
@@ -1696,7 +1866,8 @@
               <span class="arrow">&rarr;</span>
             </div>
           </a>
-          <a class="book-card" href="the-bfg.html">
+          <a class="book-card has-cover" href="the-bfg.html">
+            <span class="book-cover"><img src="/assets/images/books/library/the-bfg.jpg" alt="" width="300" height="459" loading="lazy" decoding="async"></span>
             <div class="book-card-top">
               <div class="book-title">The BFG</div>
             </div>
@@ -1719,6 +1890,7 @@
       <a href="/">Home</a>
       <a href="/homework.html">Homework</a>
       <a href="/readingaudio/">Reading Library</a>
+      <a href="/blog/">Blog</a>
     </nav>
   </div>
   <div class="footer-copy">&copy; <span id="footer-year">2026</span> Logan English Academy. Audio files are for enrolled students only.</div>

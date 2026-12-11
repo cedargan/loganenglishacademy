@@ -1,0 +1,9 @@
+# Local Jekyll build and gems (Cloudflare Pages builds the site itself)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+Gemfile.lock

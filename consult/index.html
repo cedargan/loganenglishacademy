@@ -7,10 +7,10 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
 ---
 <style>
   .quiz-wrap { max-width: 720px; margin: 0 auto; padding: 24px clamp(16px, 3vw, 32px) 32px; }
-  .quiz { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: clamp(20px, 3.5vw, 32px); box-shadow: 0 10px 40px rgba(27, 43, 75, .06); }
+  .quiz { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: clamp(20px, 3.5vw, 32px); box-shadow: 0 10px 40px rgba(19, 41, 75, .06); }
   .bar { height: 6px; border-radius: 99px; background: var(--wash); overflow: hidden; margin-bottom: 22px; }
   .bar i { display: block; height: 100%; width: 0; background: var(--gold); border-radius: 99px; transition: width .25s; }
-  .step-no { font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #9a7a1c; margin: 0 0 8px; }
+  .step-no { font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--blue); margin: 0 0 8px; }
   .quiz h2 { margin: 0 0 6px; font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.2; }
   .quiz .hint { margin: 0 0 18px; color: var(--muted); line-height: 1.55; }
   .quiz .hint a { color: var(--navy); font-weight: 600; }
@@ -43,12 +43,12 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
   .nav-row { display: flex; gap: 10px; justify-content: space-between; align-items: center; margin-top: 6px; }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 14px; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; border: 0; text-decoration: none; }
   .btn-gold { background: var(--gold); color: var(--navy); }
-  .btn-gold:hover { background: #f5cf77; }
+  .btn-gold:hover { background: #ffe14d; }
   .btn-gold:disabled { opacity: .6; cursor: default; }
   .btn-ghost { background: var(--wash); color: var(--text); }
   .btn-ghost:hover { background: #e6e9f1; }
   .btn-navy { background: var(--navy); color: #fff; }
-  .btn-navy:hover { background: #2a3f6b; color: #fff; }
+  .btn-navy:hover { background: #1f3d6b; color: #fff; }
   .err { margin: 0 0 12px; padding: 10px 14px; border-radius: 12px; background: #fdecec; color: #8a1c1c; font-weight: 600; display: none; }
   .err.show { display: block; }
   .done { text-align: center; padding: 10px 0; }
@@ -57,7 +57,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
   .done .tel { display: block; margin: 14px 0 4px; font-family: var(--font-display); font-weight: 800; font-size: 1.8rem; color: var(--navy); text-decoration: none; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .ts { margin: 0 0 14px; }
-  .post-head .lead a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+  .post-head .lead a { color: var(--blue-tint); text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 480px) { .opts.two { grid-template-columns: 1fr; } .opt small { display: none; } }
   @media (prefers-reduced-motion: reduce) { .bar i, .opt { transition: none; } }
 </style>
@@ -135,7 +135,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
   }
   function navRow(back, next) {
     return h('div', { class: 'nav-row' }, [
-      back ? h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { go(state.step - 1); } }, ['← 이전']) : h('span'),
+      back ? h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { go(state.step - 1); } }, ['이전']) : h('span'),
       next || null
     ]);
   }
@@ -160,7 +160,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
           if (!/^01[016789]-\d{3,4}-\d{4}$/.test(state.phone)) return showErr('휴대폰 번호를 확인해 주세요. (예: 010-1234-5678)');
           if (!state.childName) return showErr('아이 이름을 적어 주세요.');
           go(1);
-        } }, ['다음 →']))
+        } }, ['다음']))
       ]));
       setTimeout(function () { pn.focus(); }, 50);
       return;
@@ -194,7 +194,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
         navRow(true, q.multi ? h('button', { type: 'button', class: 'btn btn-gold', onclick: function () {
           if (!(state.answers[q.id] || []).length) return showErr('하나 이상 골라 주세요.');
           go(s + 1);
-        } }, ['다음 →']) : (cur ? h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { go(s + 1); } }, ['다음 →']) : null))
+        } }, ['다음']) : (cur ? h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { go(s + 1); } }, ['다음']) : null))
       ]));
       return;
     }
@@ -210,7 +210,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
       var note = h('textarea', { id: 'note', name: 'note', maxlength: '600', placeholder: '예: 영어를 재미있어 했으면 좋겠어요. / 수요일은 어려워요.', oninput: function () { state.note = note.value; save(); } });
       note.value = state.note;
       var consent = h('input', { type: 'checkbox', id: 'consent' });
-      var submit = h('button', { type: 'submit', class: 'btn btn-gold' }, ['상담 신청하기 →']);
+      var submit = h('button', { type: 'submit', class: 'btn btn-gold' }, ['상담 신청하기']);
       stage.appendChild(h('div', {}, [
         h('p', { class: 'step-no', text: TOTAL + ' / ' + TOTAL }),
         h('h2', { text: '마지막이에요' }),
@@ -247,7 +247,7 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
             try { sessionStorage.removeItem(KEY); } catch (e) {}
             done();
           })
-          .catch(function (e) { submit.disabled = false; submit.textContent = '상담 신청하기 →'; showErr(e && e.message && !/JSON|fetch|token/i.test(e.message) ? e.message : '지금은 보낼 수 없어요. 잠시 후 다시 시도하시거나 010-2596-7060으로 전화 주세요.'); });
+          .catch(function (e) { submit.disabled = false; submit.textContent = '상담 신청하기'; showErr(e && e.message && !/JSON|fetch|token/i.test(e.message) ? e.message : '지금은 보낼 수 없어요. 잠시 후 다시 시도하시거나 010-2596-7060으로 전화 주세요.'); });
       };
       return;
     }
@@ -256,7 +256,6 @@ description: "로건원어민영어 온라인 상담 신청. 3분 설문으로 �
     bar.style.width = '100%';
     stage.textContent = '';
     stage.appendChild(h('div', { class: 'done' }, [
-      h('div', { class: 'big', text: '🙌' }),
       h('h2', { text: '신청이 접수되었어요' }),
       h('p', {}, [state.childName + ' 친구에 대해 알려 주셔서 고맙습니다. ', h('b', { text: '1~2일 안에 ' + state.phone + '로 전화' }), '드릴게요.']),
       h('p', { class: 'hint', text: '급하시면 지금 바로 전화 주셔도 좋아요.' }),

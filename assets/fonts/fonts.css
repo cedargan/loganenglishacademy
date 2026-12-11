@@ -1,0 +1,9 @@
+/* Brand Kit fonts (Logan Brand Guide §6), served from this site.
+   Bebas Neue = English titles, Nunito = English text; Korean falls through to Noto Sans KR (Google Fonts).
+   size-adjust evens out the sizes next to Noto Sans KR, which draws larger at the same font-size:
+   Nunito's x-height is 0.49em vs Noto's 0.54em; Bebas caps are 0.70em vs Noto Black's 0.75em and read lighter.
+   Files are Latin subsets of the TTFs in Brand Kit/02 Fonts (SIL Open Font License). */
+@font-face { font-family: "Logan Bebas"; src: url("/assets/fonts/bebas-neue.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; size-adjust: 110%; }
+@font-face { font-family: "Logan Nunito"; src: url("/assets/fonts/nunito-400.woff2") format("woff2"); font-weight: 300 500; font-style: normal; font-display: swap; size-adjust: 107%; }
+@font-face { font-family: "Logan Nunito"; src: url("/assets/fonts/nunito-700.woff2") format("woff2"); font-weight: 600 700; font-style: normal; font-display: swap; size-adjust: 107%; }
+@font-face { font-family: "Logan Nunito"; src: url("/assets/fonts/nunito-800.woff2") format("woff2"); font-weight: 800 1000; font-style: normal; font-display: swap; size-adjust: 107%; }

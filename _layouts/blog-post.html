@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+  {%- include head.html -%}
+
+  <body class="wide-page article-page blog-page">
+
+    {%- include header.html -%}
+
+    <main id="main" aria-label="Content">
+      <div class="post-head blog-head">
+        <p class="kicker"><a href="{{ '/blog/' | relative_url }}">Blog</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time></p>
+        <h1>{{ page.title }}</h1>
+      </div>
+
+      <article class="article blog-article" itemscope itemtype="https://schema.org/BlogPosting">
+        {%- if page.image and page.image != '/assets/images/og-image.png' %}
+        <figure class="blog-cover{% if page.image_portrait %} portrait{% endif %}">
+          <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" {% if page.image_portrait %}width="1280" height="1600"{% else %}width="1600" height="900"{% endif %} fetchpriority="high">
+        </figure>
+        {%- endif %}
+
+        <div class="blog-body" itemprop="articleBody">
+          {{ content }}
+        </div>
+
+        <aside class="blog-cta" aria-label="상담 신청">
+          <p class="blog-cta-title">우리 아이에게 맞는 반이 궁금하신가요?</p>
+          <p>3분 질문지로 상담을 신청하시면, 무료 레벨 테스트 일정을 안내해 드립니다.</p>
+          <div class="blog-cta-actions">
+            <a class="blog-btn gold" href="{{ '/consult/' | relative_url }}">상담 신청하기</a>
+            <a class="blog-btn ghost" href="tel:+821025967060">010-2596-7060</a>
+          </div>
+        </aside>
+
+        <nav class="blog-pager" aria-label="다른 글">
+          {%- if page.previous %}
+          <a class="prev" href="{{ page.previous.url | relative_url }}"><small>← 이전 글</small><b>{{ page.previous.title }}</b></a>
+          {%- else %}<span></span>{% endif %}
+          {%- if page.next %}
+          <a class="next" href="{{ page.next.url | relative_url }}"><small>다음 글 →</small><b>{{ page.next.title }}</b></a>
+          {%- endif %}
+        </nav>
+        <p class="blog-back"><a href="{{ '/blog/' | relative_url }}">블로그 목록으로</a></p>
+      </article>
+    </main>
+
+    {%- include footer.html -%}
+
+    {%- include sub-footer.html -%}
+
+  </body>
+
+</html>

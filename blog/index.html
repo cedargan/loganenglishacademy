@@ -1,0 +1,39 @@
+---
+layout: wide
+title: 블로그
+permalink: /blog/
+description: 로건원어민영어 블로그. 우리 원의 수업, 커리큘럼, 영어 로드맵과 매달 소식을 전해 드립니다.
+---
+<div class="post-head blog-head">
+  <p class="kicker">Blog · 로건원어민영어 이야기</p>
+  <h1>블로그</h1>
+  <p class="lead">수업 이야기, 커리큘럼과 영어 로드맵, 그리고 매달 학원 소식을 전해 드립니다.</p>
+</div>
+
+<div class="blog-list-wrap">
+  {%- assign posts = site.posts %}
+  {%- if posts.size > 0 %}
+  <ul class="blog-list">
+    {%- for post in posts %}
+    <li>
+      <a class="blog-card" href="{{ post.url | relative_url }}">
+        <span class="blog-card-img">
+          {%- if post.image and post.image != '/assets/images/og-image.png' %}
+          <img src="{{ post.image | relative_url }}" alt="" loading="lazy" width="800" height="450"{% if post.image_portrait %} style="object-position: 50% 30%"{% endif %}>
+          {%- else %}
+          <span class="blog-card-ph" aria-hidden="true">Genuine English</span>
+          {%- endif %}
+        </span>
+        <span class="blog-card-text">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y년 %-m월 %-d일" }}</time>
+          <b>{{ post.title }}</b>
+          {%- if post.description %}<span class="blog-card-desc">{{ post.description }}</span>{% endif %}
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="muted">아직 올라온 글이 없습니다.</p>
+  {%- endif %}
+</div>

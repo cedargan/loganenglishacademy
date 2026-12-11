@@ -6,7 +6,12 @@ layout: article
 <p class="class-facts">
   <span><b>수준</b> {{ cls.level }}</span>
   <span><b>이런 친구들</b> {{ cls.grade }}</span>
-  <span><b>CEFR</b> 약 {{ cls.cefr }}</span>
+  <span><b>CEFR</b> {{ cls.cefr }}</span>
+  <span><b>수업 시간</b> 월~금 {{ cls.time }}</span>
+  <span><b>정원</b> 반별 최대 8명</span>
+  {%- if cls.start %}
+  <span><b>개강</b> {{ cls.start }}</span>
+  {%- endif %}
 </p>
 
 {{ content }}
@@ -15,7 +20,14 @@ layout: article
 <h2>지금 쓰는 책</h2>
 <ul class="course-list">
   {%- for b in books.course %}
-  <li><b>{{ b.title }}</b><small>{{ b.series }}</small></li>
+  <li>
+    {%- if b.cover %}
+    <img class="cover" src="{{ b.cover | relative_url }}" alt="" width="216" height="{{ b.cover_h | default: 288 }}" loading="lazy">
+    {%- else %}
+    <span class="cover cover-ph" aria-hidden="true">{{ b.title }}</span>
+    {%- endif %}
+    <div><b>{{ b.title }}</b><small>{{ b.series }}</small>{% if b.ko %}<p>{{ b.ko }}</p>{% endif %}</div>
+  </li>
   {%- endfor %}
 </ul>
 {%- endif %}
@@ -25,21 +37,50 @@ layout: article
 <p class="muted">수업에서 함께 읽고, 집에서는 <a href="{{ '/readingaudio/' | relative_url }}">Reading Library</a>의 음원으로 다시 들어요. 제목을 누르면 음원 페이지로 갑니다.</p>
 <ul class="reader-list">
   {%- for b in books.readers %}
-  <li>
-    {%- if b.url %}<a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% else %}<span class="t">{{ b.title }}</span>{% endif %}
-    <small>{{ b.series }}</small>
-    {%- if b.ko %}<p>{{ b.ko }}</p>{% endif %}
+  <li{% if b.cover %} class="has-cover"{% endif %}>
+    {%- if b.cover %}
+    <img class="cover" src="{{ b.cover | relative_url }}" alt="" width="150" height="{{ b.cover_h | default: 200 }}" loading="lazy">
+    {%- endif %}
+    <div>
+      {%- if b.url %}<a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% else %}<span class="t">{{ b.title }}</span>{% endif %}
+      <small>{{ b.series }}</small>
+      {%- if b.ko %}<p>{{ b.ko }}</p>{% endif %}
+    </div>
   </li>
   {%- endfor %}
 </ul>
 {%- endif %}
 
+{%- if cls.roadmap_stage %}
+<h2>로드맵 {{ cls.roadmap_stage }}단계: {{ cls.roadmap_name }} ({{ cls.roadmap_length }})</h2>
+<p>{{ cls.roadmap_text }}</p>
+<p class="class-roadmap-link"><a href="{{ '/blog/english-roadmap/' | relative_url }}">English Roadmap 전체 보기</a></p>
+{%- endif %}
+
+<div class="class-info">
+  <section>
+    <h3>성장 확인</h3>
+    <p>수업마다 1:1 스피킹 체크로 배운 내용을 실제로 말할 수 있는지 확인해요. 1년에 두 번 레벨 테스트를 보고, 계절마다 학습 리포트를 보내 드립니다. 준비가 되면 다음 반으로 올라갑니다.</p>
+  </section>
+  <section>
+    <h3>준비물</h3>
+    <p>{{ cls.supplies | default: "영어 공책(필수), 연필, 지우개, 네임펜, 빨간 펜" }}</p>
+  </section>
+  <section>
+    <h3>수강료</h3>
+    <p>수강료와 교재비, 결제 방법은 <a href="{{ '/tuition/' | relative_url }}">수강료 안내</a>에서 확인해 주세요.</p>
+  </section>
+</div>
+
 <div class="class-next">
   {%- if cls.next %}
   {%- assign n = site.data.classes | where: "slug", cls.next | first %}
-  <a class="next" href="{{ '/classes/' | append: n.slug | append: '/' | relative_url }}" style="--cls: var(--{{ n.slug }}); --cls-dk: var(--{{ n.slug }}-dk)"><small>다음 반</small><b>{{ n.emoji }} {{ n.name }}</b><span>{{ n.level }}</span></a>
+  <a class="next" href="{{ '/classes/' | append: n.slug | append: '/' | relative_url }}"><small>다음 반</small><b>{{ n.name }}</b><span>{{ n.level }}</span></a>
   {%- else %}
   <a class="next" href="{{ '/classes/' | relative_url }}"><small>모든 반 보기</small><b>Classes</b><span>Kind부터 Patience까지</span></a>
   {%- endif %}
-  <a class="consult" href="{{ '/consult/' | relative_url }}"><small>우리 아이는 어느 반일까요?</small><b>상담 신청 →</b><span>3분 설문을 남겨 주시면 전화로 알맞은 반을 안내해 드려요</span></a>
+  <a class="consult" href="{{ '/consult/' | relative_url }}"><small>우리 아이는 어느 반일까요?</small><b>상담 신청</b><span>3분 설문을 남겨 주시면 전화로 알맞은 반을 안내해 드려요</span></a>
 </div>
+{%- if page.note %}
+<aside class="class-note">{{ page.note | markdownify }}</aside>
+{%- endif %}
