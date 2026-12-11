@@ -20,7 +20,14 @@ layout: article
 <h2>지금 쓰는 책</h2>
 <ul class="course-list">
   {%- for b in books.course %}
-  <li><b>{{ b.title }}</b><small>{{ b.series }}</small></li>
+  <li>
+    {%- if b.cover %}
+    <img class="cover" src="{{ b.cover | relative_url }}" alt="" width="216" height="{{ b.cover_h | default: 288 }}" loading="lazy">
+    {%- else %}
+    <span class="cover cover-ph" aria-hidden="true">{{ b.title }}</span>
+    {%- endif %}
+    <div><b>{{ b.title }}</b><small>{{ b.series }}</small>{% if b.ko %}<p>{{ b.ko }}</p>{% endif %}</div>
+  </li>
   {%- endfor %}
 </ul>
 {%- endif %}
@@ -30,10 +37,15 @@ layout: article
 <p class="muted">수업에서 함께 읽고, 집에서는 <a href="{{ '/readingaudio/' | relative_url }}">Reading Library</a>의 음원으로 다시 들어요. 제목을 누르면 음원 페이지로 갑니다.</p>
 <ul class="reader-list">
   {%- for b in books.readers %}
-  <li>
-    {%- if b.url %}<a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% else %}<span class="t">{{ b.title }}</span>{% endif %}
-    <small>{{ b.series }}</small>
-    {%- if b.ko %}<p>{{ b.ko }}</p>{% endif %}
+  <li{% if b.cover %} class="has-cover"{% endif %}>
+    {%- if b.cover %}
+    <img class="cover" src="{{ b.cover | relative_url }}" alt="" width="150" height="{{ b.cover_h | default: 200 }}" loading="lazy">
+    {%- endif %}
+    <div>
+      {%- if b.url %}<a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% else %}<span class="t">{{ b.title }}</span>{% endif %}
+      <small>{{ b.series }}</small>
+      {%- if b.ko %}<p>{{ b.ko }}</p>{% endif %}
+    </div>
   </li>
   {%- endfor %}
 </ul>

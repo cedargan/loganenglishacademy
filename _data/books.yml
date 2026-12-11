@@ -1,117 +1,161 @@
 # Class book lists. Keyed by class slug.
-# course = coursebooks/workbooks (class + homework); readers = home reading via the Reading Library.
+# course = the textbook(s) the class is using now (check the homework page), with cover in assets/images/books/ and a one-line Korean description; readers = home reading via the Reading Library.
 
 kind:
   course:
-    - { title: "Oxford Phonics 시리즈", series: "Oxford" }
+    - title: "Oxford Phonics World 1"
+      series: "Oxford University Press"
+      cover: /assets/images/books/oxford-phonics-world-1.jpg
+      cover_h: 280
+      ko: "알파벳의 이름과 소리부터 시작하는 파닉스 교재예요. 노래와 챈트로 소리를 익히고, 소리를 이어 첫 단어를 읽어요."
   readers:
     - title: "Hello, Goodbye"
       series: "Read and Imagine · Starter"
       url: /readingaudio/readandimagine/starter/hello-goodbye-us-english
+      cover: /assets/images/books/library/hello-goodbye-us-english.jpg
+      cover_h: 196
       ko: "만나서 반가운 인사, 헤어질 때의 인사, 첫 문장부터 입이 열려요"
     - title: "At the Zoo"
       series: "Read and Imagine · Starter"
       url: /readingaudio/readandimagine/starter/at-the-zoo-us-english
+      cover: /assets/images/books/library/at-the-zoo-us-english.jpg
+      cover_h: 196
       ko: "동물원에서 만나는 동물들을 영어로 불러 봐요"
     - title: "The Cake Machine"
       series: "Read and Imagine · Beginner"
       url: /readingaudio/readandimagine/beginner/the-cake-machine
+      cover: /assets/images/books/library/the-cake-machine.jpg
+      cover_h: 196
       ko: "버튼만 누르면 케이크가 나오는 기계가 있다면?"
     - title: "The Little Red Hen"
       series: "Classic Tales · Level 1"
       url: /readingaudio/classics-tales/level-1/the-little-red-hen
+      cover: /assets/images/books/library/the-little-red-hen.jpg
+      cover_h: 196
       ko: "빨간 암탉이 빵을 굽는 동안 게으른 친구들은 뭘 했을까요?"
 
 brave:
   course:
-    - { title: "Oxford Discover 2", series: "Oxford" }
-    - { title: "Oxford Discover 1", series: "Oxford" }
-    - { title: "Everybody Up 3", series: "Oxford" }
-    - { title: "Picture Dictionary", series: "Oxford" }
-    - { title: "Activity Book", series: "Oxford" }
+    - title: "Oxford Discover 2"
+      series: "Oxford University Press"
+      cover: /assets/images/books/oxford-discover-2.jpg
+      cover_h: 279
+      ko: "단원마다 큰 질문(Big Question) 하나를 두고, 이야기와 논픽션 글을 읽으며 생각을 영어로 말해요. 숙제는 워크북과 문법책으로 해요."
   readers:
     - title: "The New Glasses"
       series: "Read and Imagine · Level 1"
       url: /readingaudio/readandimagine/level1/the-new-glasses
+      cover: /assets/images/books/library/the-new-glasses.jpg
+      cover_h: 212
       ko: "안경을 쓰자 세상이 달라 보이기 시작해요"
     - title: "Clunk's New Job"
       series: "Read and Imagine · Level 2"
       url: /readingaudio/readandimagine/level2/readandimagine2-clunks-new-job
+      cover: /assets/images/books/library/readandimagine2-clunks-new-job.jpg
+      cover_h: 212
       ko: "로봇 클렁크에게 새 일자리가 생겼어요"
     - title: "Wild Cats"
       series: "Read and Discover · Level 1"
       url: /readingaudio/readanddiscover/level-1/wild-cats
+      cover: /assets/images/books/library/wild-cats.jpg
+      cover_h: 212
       ko: "사자, 호랑이, 치타. 야생 고양이의 세계로!"
     - title: "King Arthur and the Sword"
       series: "Classic Tales · Level 2"
       url: /readingaudio/classics-tales/level-2/king-arthur-and-the-sword
+      cover: /assets/images/books/library/king-arthur-and-the-sword.jpg
+      cover_h: 196
       ko: "바위에 꽂힌 검을 뽑는 사람이 왕이 된다고요?"
 
 truth:
   course:
-    - { title: "Oxford Discover 3", series: "Oxford" }
-    - { title: "Starlight 3", series: "Oxford" }
-    - { title: "Wordlist", series: "주간 단어 리스트" }
-    - { title: "Grammar Worksheet", series: "문법 워크시트" }
+    - title: "Oxford Discover 3"
+      series: "Oxford University Press"
+      cover: /assets/images/books/oxford-discover-3.jpg
+      cover_h: 279
+      ko: "과학, 사회 같은 주제를 큰 질문으로 열고, 이야기와 논픽션을 함께 읽으며 생각을 영어로 말하고 써요. 숙제는 워크북으로 해요."
   readers:
     - title: "Perseus"
       series: "Dominoes · Quick Starter"
       url: /readingaudio/dominoes/quickstarter/perseus-2
+      cover: /assets/images/books/library/perseus-2.jpg
+      cover_h: 212
       ko: "눈을 마주치면 돌이 되는 괴물 메두사에 맞선 영웅"
     - title: "The Selfish Giant"
       series: "Dominoes · Quick Starter"
       url: /readingaudio/dominoes/quickstarter/the-selfish-giant
+      cover: /assets/images/books/library/the-selfish-giant.jpg
+      cover_h: 212
       ko: "아이들을 쫓아낸 거인의 정원에 겨울만 계속돼요"
     - title: "Wonderful Water"
       series: "Read and Discover · Level 3"
       url: /readingaudio/readanddiscover/level-3/wonderful-water
+      cover: /assets/images/books/library/wonderful-water.jpg
+      cover_h: 212
       ko: "비, 강, 바다. 물은 어디서 와서 어디로 갈까요?"
     - title: "Danger! Bugs!"
       series: "Read and Imagine · Level 3"
       url: /readingaudio/readandimagine/level3/level3-danger-bugs
+      cover: /assets/images/books/library/level3-danger-bugs.jpg
+      cover_h: 212
       ko: "작은 벌레들이 만드는 아슬아슬한 위기"
 
 virtue:
   course:
-    - { title: "Oxford Discover 4", series: "Oxford" }
-    - { title: "Starlight 4", series: "Oxford" }
-    - { title: "Wordlist", series: "주간 단어 리스트" }
-    - { title: "Grammar Worksheet", series: "문법 워크시트" }
+    - title: "Oxford Discover 4"
+      series: "Oxford University Press"
+      cover: /assets/images/books/oxford-discover-4.jpg
+      cover_h: 279
+      ko: "큰 질문 하나로 한 단원을 탐구하며 더 긴 글을 읽고, 근거를 들어 말하고 쓰는 연습을 해요. 숙제는 워크북과 문법책으로 해요."
   readers:
     - title: "The Wrong Trousers"
       series: "Dominoes · Level 1"
       url: /readingaudio/dominoes/level-1/the-wrong-trousers
+      cover: /assets/images/books/library/the-wrong-trousers.jpg
+      cover_h: 212
       ko: "월레스와 그로밋, 수상한 로봇 바지와 펭귄 사건"
     - title: "Journey to the West"
       series: "Dominoes · Level 1"
       url: /readingaudio/dominoes/level-1/journey-to-the-west
+      cover: /assets/images/books/library/journey-to-the-west.jpg
+      cover_h: 212
       ko: "손오공과 함께 떠나는 서쪽으로의 대모험"
     - title: "Jake's Parrot"
       series: "Dominoes · Level 1"
       url: /readingaudio/dominoes/level-1/jakes-parrot
+      cover: /assets/images/books/library/jakes-parrot.jpg
+      cover_h: 212
       ko: "말하는 앵무새가 비밀을 알고 있다면?"
     - title: "The Swiss Family Robinson"
       series: "Dominoes · Level 1"
       url: /readingaudio/dominoes/level-1/the-swiss-family-robinson
+      cover: /assets/images/books/library/the-swiss-family-robinson.jpg
+      cover_h: 212
       ko: "배가 난파되고, 가족은 무인도에서 살아남아야 해요"
 
 patience:
   course:
-    - { title: "Reading Explorer 1", series: "National Geographic Learning" }
-    - { title: "Reading Explorer 2", series: "National Geographic Learning" }
-    - { title: "Great Writing 1", series: "National Geographic Learning" }
-    - { title: "Starlight 5", series: "Oxford" }
-    - { title: "Wordlist", series: "주간 단어 리스트" }
+    - title: "Reading Explorer 1"
+      series: "National Geographic Learning"
+      cover: /assets/images/books/reading-explorer-1.jpg
+      cover_h: 277
+      ko: "National Geographic의 사진과 실제 이야기로 자연, 문화, 과학을 읽는 리딩 교재예요. 단원마다 읽기 전략과 생각을 묻는 질문이 함께 있어요."
   readers:
     - title: "Wayside School Gets a Little Stranger"
       series: "Louis Sachar · Chapter Book"
       url: /readingaudio/waysideschool/wayside-school-gets-a-little-stranger
+      cover: /assets/images/books/library/wayside-school-gets-a-little-stranger.jpg
+      cover_h: 223
       ko: "30층짜리 이상한 학교, 웃음이 끊이지 않는 미국 인기 동화"
     - title: "V is for Vampire"
       series: "Dominoes · Level 2"
       url: /readingaudio/dominoes/level-2/v-is-for-vampire
+      cover: /assets/images/books/library/v-is-for-vampire.jpg
+      cover_h: 212
       ko: "뱀파이어가 나타났다! 오싹하고 흥미진진한 한 편"
     - title: "Conan the Barbarian: Red Nails"
       series: "Dominoes · Level 3"
       url: /readingaudio/dominoes/level-3/conan-the-barbarian-red-nails
+      cover: /assets/images/books/library/conan-the-barbarian-red-nails.jpg
+      cover_h: 212
       ko: "전사 코난이 잃어버린 도시의 비밀에 뛰어들어요"

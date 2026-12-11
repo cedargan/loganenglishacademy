@@ -92,7 +92,7 @@ const CONFIG = {
 </header>
 
 <div class="banner">
-  <div class="banner-badge" id="book-emoji"></div>
+  <div class="banner-badge has-cover" id="book-emoji" aria-hidden="true"><img src="/assets/images/books/library/hatchet.jpg" alt="" width="300" height="446"></div>
   <div>
     <h1 class="banner-title" id="book-title"></h1>
     <div class="banner-author" id="book-author"></div>
@@ -127,7 +127,7 @@ const CONFIG = {
   const C = CONFIG;
 
   document.title = C.bookTitle + ' Audio — ' + C.academyName;
-  document.getElementById('book-emoji').textContent  = C.bookEmoji;
+  if (!document.querySelector('#book-emoji img')) document.getElementById('book-emoji').textContent  = C.bookEmoji;
   document.getElementById('book-title').textContent  = C.bookTitle;
   document.getElementById('book-author').textContent = C.bookAuthor;
   document.getElementById('chapter-count').textContent = C.chapters.length;

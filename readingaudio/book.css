@@ -22,11 +22,11 @@ a { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 
 /* ── Site header (canonical; keep identical on every page) ── */
-.site-header{display:flex;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
+.site-header{display:flex;flex-wrap:wrap;row-gap:8px;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
 .site-header .site-brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none}
 .site-header img{height:31px;width:auto}
 .site-header .site-name{font-family:var(--font-display);font-size:1.08rem;font-weight:700;letter-spacing:-.01em;color:var(--text);white-space:nowrap}
-.site-header nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.site-header nav{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:6px;align-items:center;gap:4px}
 .site-header nav a{font-weight:500;font-size:.92rem;color:var(--muted);text-decoration:none;padding:8px 13px;border-radius:10px;white-space:nowrap}
 .site-header nav a:hover,.site-header nav a[aria-current=page]{background:var(--wash);color:var(--text)}
 .site-header nav a:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
@@ -39,7 +39,7 @@ a { color: var(--accent); }
 
 .site-header .nav-drop a small{margin-left:auto;padding-left:14px;font-weight:500;font-size:.78rem;color:var(--muted)}
 .site-header .nav-drop a.all{justify-content:center;margin-top:4px;padding-top:10px;border-top:1px solid var(--border);border-radius:0 0 10px 10px;color:var(--navy)}
-@media(max-width:900px){.site-header nav .nav-optional{display:none}}@media(max-width:720px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
+@media(max-width:900px){.site-header nav .nav-optional{display:none}.site-header nav a{padding:8px 10px}}@media(max-width:760px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%;justify-content:flex-start}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
 @media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%;flex-wrap:wrap;row-gap:6px}.site-header nav a{background:var(--wash);color:var(--text);padding:7px 10px}.site-header nav>a,.site-header nav .nav-menu,.site-header nav .nav-menu>a{flex:1 1 auto;justify-content:center;text-align:center}.site-header .site-name{white-space:normal}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
 
 /* ── Book title band ── */
@@ -111,3 +111,11 @@ a { color: var(--accent); }
 }
 /* Download buttons are turned off; chapters play in the page only. */
 .cdl, .download-btn, .ch-download { display: none !important; }
+
+/* ── Cover photo in place of the emoji badge ── */
+.bdg.has-cover, .banner-badge.has-cover { width: auto; height: auto; padding: 0; border-radius: 0; background: none; }
+.bdg.has-cover img, .banner-badge.has-cover img { display: block; width: 64px; height: auto; border-radius: 4px; box-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+@media (max-width: 560px) { .bdg.has-cover img, .banner-badge.has-cover img { width: 52px; } }
+
+/* long footer names wrap instead of widening the page */
+.footer-brand { min-width: 0; overflow-wrap: anywhere; }

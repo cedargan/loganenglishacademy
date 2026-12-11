@@ -38,11 +38,11 @@ a { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 
 /* ── Site header (canonical; keep identical on every page) ── */
-.site-header{display:flex;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
+.site-header{display:flex;flex-wrap:wrap;row-gap:8px;align-items:center;gap:14px;padding:14px max(var(--gutter),calc((100% - 1180px) / 2));background:var(--card);border-bottom:1px solid var(--border);line-height:1.4}
 .site-header .site-brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none}
 .site-header img{height:31px;width:auto}
 .site-header .site-name{font-family:var(--font-display);font-size:1.08rem;font-weight:700;letter-spacing:-.01em;color:var(--text);white-space:nowrap}
-.site-header nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.site-header nav{margin-left:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:6px;align-items:center;gap:4px}
 .site-header nav a{font-weight:500;font-size:.92rem;color:var(--muted);text-decoration:none;padding:8px 13px;border-radius:10px;white-space:nowrap}
 .site-header nav a:hover,.site-header nav a[aria-current=page]{background:var(--wash);color:var(--text)}
 .site-header nav a:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
@@ -55,7 +55,7 @@ a { color: var(--accent); }
 
 .site-header .nav-drop a small{margin-left:auto;padding-left:14px;font-weight:500;font-size:.78rem;color:var(--muted)}
 .site-header .nav-drop a.all{justify-content:center;margin-top:4px;padding-top:10px;border-top:1px solid var(--border);border-radius:0 0 10px 10px;color:var(--navy)}
-@media(max-width:900px){.site-header nav .nav-optional{display:none}}@media(max-width:720px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
+@media(max-width:900px){.site-header nav .nav-optional{display:none}.site-header nav a{padding:8px 10px}}@media(max-width:760px){.site-header{flex-wrap:wrap;row-gap:8px}.site-header nav{margin-left:0;width:100%;justify-content:flex-start}}@media(max-width:640px){.site-header nav a{padding:8px 10px}}
 @media(max-width:540px){.site-header{flex-wrap:wrap;row-gap:8px;padding-block:12px 10px}.site-header nav{margin-left:0;width:100%;flex-wrap:wrap;row-gap:6px}.site-header nav a{background:var(--wash);color:var(--text);padding:7px 10px}.site-header nav>a,.site-header nav .nav-menu,.site-header nav .nav-menu>a{flex:1 1 auto;justify-content:center;text-align:center}.site-header .site-name{white-space:normal}.site-header .nav-drop{display:none!important}.site-header .nav-menu>a .chev{display:none}}
 
 /* ── Book title band ── */
@@ -75,7 +75,7 @@ a { color: var(--accent); }
   line-height: 1; letter-spacing: .01em; text-wrap: balance; overflow-wrap: anywhere; font-synthesis: none;}
 .bs, .banner-author { font-size: .95rem; color: #c9dcec; margin-top: 8px; }
 .bm, .banner-meta { text-align: right; background: rgba(255, 255, 255, .08); border-radius: 16px; padding: 12px 16px; }
-.mn, .meta-num { font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; line-height: 1; letter-spacing: -.03em; color: var(--gold); font-variant-numeric: tabular-nums; }
+.mn, .meta-num { font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; line-height: 1; letter-spacing: -.03em; color: var(--blue-tint); font-variant-numeric: tabular-nums; }
 .ml, .meta-label { font-size: .7rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: #c9dcec; margin-top: 4px; }
 @media (max-width: 540px) {
   .ban, .banner { grid-template-columns: auto minmax(0, 1fr); border-radius: 22px; gap: 14px; }
@@ -90,7 +90,7 @@ a { color: var(--accent); }
 .ch:hover, .track-item:hover, .chapter-card:hover { box-shadow: 0 12px 28px -20px rgba(17, 26, 46, .4); }
 .ct, .track-top, .chapter-top { display: flex; align-items: center; gap: 14px; padding: 14px 18px 10px; }
 .cn, .track-num, .ch-num {
-  width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: var(--gold);
+  width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff;
   font-family: var(--font-display); font-size: .95rem; font-weight: 800;
   display: grid; place-items: center; flex-shrink: 0; font-variant-numeric: tabular-nums;
 }
@@ -127,6 +127,13 @@ a { color: var(--accent); }
 }
 /* Download buttons are turned off; chapters play in the page only. */
 .cdl, .download-btn, .ch-download { display: none !important; }
+  
+    /* ── Cover photo in place of the emoji badge ── */
+    .bdg.has-cover, .banner-badge.has-cover { width: auto; height: auto; padding: 0; border-radius: 0; background: none; }
+    .bdg.has-cover img, .banner-badge.has-cover img { display: block; width: 64px; height: auto; border-radius: 4px; box-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+    @media (max-width: 560px) { .bdg.has-cover img, .banner-badge.has-cover img { width: 52px; } }
+    
+      .footer-brand { min-width: 0; overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
@@ -157,7 +164,7 @@ a { color: var(--accent); }
 </header>
 
 <div class="banner">
-  <div class="banner-badge">🧛🏻</div>
+  <div class="banner-badge has-cover" aria-hidden="true"><img src="/assets/images/books/library/v-is-for-vampire.jpg" alt="" width="300" height="425"></div>
   <div>
     <h1 class="banner-title">V is for Vampire</h1>
     <div class="banner-author">Lesley Thompson</div>

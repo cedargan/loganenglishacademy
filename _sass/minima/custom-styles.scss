@@ -55,6 +55,8 @@ body {
   // so on very wide monitors the brand and menu don't drift to the screen edges.
   padding: 14px #{"max(clamp(16px, 3vw, 32px), calc((100% - 1180px) / 2))"};  // interpolated so Sass passes CSS max() through untouched
   display: flex;
+  flex-wrap: wrap;     // lets the menu drop to its own row when text is enlarged
+  row-gap: 8px;
   align-items: center;
   gap: 14px;
   min-height: unset;
@@ -85,6 +87,9 @@ body {
   nav {
     margin-left: auto;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    row-gap: 6px;
     align-items: center;
     gap: 4px;
 
@@ -138,10 +143,11 @@ body {
 // Mid widths: drop Contact (it is in the footer), then put the menu on its own row
 @media (max-width: 900px) {
   .site-header nav .nav-optional { display: none; }
+  .site-header nav a { padding: 8px 10px; }
 }
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   .site-header { flex-wrap: wrap; row-gap: 8px; }
-  .site-header nav { margin-left: 0; width: 100%; }
+  .site-header nav { margin-left: 0; width: 100%; justify-content: flex-start; }
 }
 @media (max-width: 640px) {
   .site-header nav a { padding: 8px 10px; }
@@ -391,15 +397,25 @@ a {
 }
 .course-list {
   list-style: none; margin: 0 0 8px; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px;
-  li { padding: 12px 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); line-height: 1.35; }
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(#{"min(100%, 320px)"}, 1fr)); gap: 12px;
+  li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 18px; align-items: start;
+       padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); line-height: 1.35; }
+  .cover { display: block; width: 84px; height: auto; border-radius: 4px; box-shadow: 0 1px 2px rgba(19, 41, 75, .12), 0 4px 12px rgba(19, 41, 75, .10); }
+  .cover-ph { display: grid; place-items: center; aspect-ratio: 3 / 4; padding: 6px; box-shadow: none; background: var(--sky);
+              font-family: var(--font-title); font-weight: 900; font-synthesis: none; font-size: .95rem; line-height: 1; letter-spacing: .02em; text-align: center; color: var(--blue); overflow-wrap: anywhere; }
   b { display: block; font-family: var(--font-display); font-size: 1rem; }
-  small { color: var(--muted); font-size: .82rem; }
+  small { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .02em; }
+  p { margin: 8px 0 0; font-size: .92rem; line-height: 1.6; color: var(--text); }
 }
 .reader-list {
   list-style: none; margin: 0 0 8px; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(#{"min(100%, 230px)"}, 1fr)); gap: 12px;
-  li { padding: 14px 16px; border-radius: 14px; background: var(--wash); line-height: 1.4; }
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(#{"min(100%, 300px)"}, 1fr)); gap: 12px;
+  li { position: relative; padding: 14px 16px; border-radius: 14px; background: var(--wash); line-height: 1.4; }
+  li.has-cover { display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 14px; align-items: start; }
+  .cover { display: block; width: 60px; height: auto; border-radius: 3px; box-shadow: 0 1px 2px rgba(19, 41, 75, .12), 0 3px 10px rgba(19, 41, 75, .10); }
+  // the whole card opens the book's audio page
+  a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+  li:hover { background: var(--sky); }
   a, .t { display: block; min-height: 24px; font-family: var(--font-display); font-weight: 800; font-size: 1.02rem; letter-spacing: -.01em; color: var(--text); text-decoration: none; }
   a:hover { color: var(--blue); text-decoration: underline; }
   small { display: block; margin-top: 2px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
