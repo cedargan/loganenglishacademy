@@ -67,12 +67,13 @@
       .btn-gold .ico svg { width: 14px; height: 14px; }
 
       /* Intro video: still image first, the file only loads on play */
-      .vsl { scroll-margin-top: 16px; text-align: center; }
-      .vsl h2, .vsl .sub { text-wrap: balance; word-break: keep-all; }
-      .sec.vsl .sub { margin-inline: auto; }
+      .hero .vsl-title {
+        margin: 0 0 16px; color: #fff; font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.25;
+        text-wrap: balance; word-break: keep-all;
+      }
       .vsl-frame {
-        position: relative; aspect-ratio: 16 / 9; max-width: 960px; margin: 0 auto;
-        border-radius: 24px; overflow: hidden; background: var(--navy);
+        position: relative; aspect-ratio: 16 / 9; max-width: 860px; margin: 0 auto clamp(22px, 3vw, 30px);
+        border-radius: 24px; overflow: hidden; background: #0c1d35;
       }
       .vsl-frame video { display: block; width: 100%; height: 100%; }
       .vsl-play {
@@ -94,12 +95,6 @@
       }
       .vsl-play .cap strong { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.05rem, 2.8vw, 1.8rem); line-height: 1.3; word-break: keep-all; }
       .vsl-play .cap small { font-size: clamp(.8rem, 1.5vw, .95rem); color: #dbe8f3; }
-      .vsl-next { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 22px; margin-top: 22px; }
-      .vsl-next a:not(.btn) { color: var(--navy); font-weight: 700; text-decoration: none; padding: 8px 0; }
-      .vsl-next a:not(.btn):hover { text-decoration: underline; }
-      .btn-navy { background: var(--navy); color: #fff; }
-      .btn-navy:hover { background: #1d3d6b; color: #fff; }
-      .btn-navy:focus-visible { outline-color: var(--blue); }
 
       /* Sections */
       .sec {
@@ -223,50 +218,39 @@
         <div>
           <h1>우리 아이가 영어 유창성의 문을<br>열고 들어가길 바라시나요?</h1>
           <p class="hero-sub">로건원어민영어에서 우리 아이에게 최고의 언어 학습 경험을 선물하세요. 미국인 원장선생님과 English Only로 듣고 말하며, 읽기·학습·워크시트가 그 실력을 단단히 받쳐 줍니다.</p>
+          <h2 class="vsl-title">로건원어민영어, 5분 영상으로 만나 보세요.</h2>
+          <div class="vsl-frame">
+            <video id="vsl" controls playsinline preload="none" width="1280" height="720"
+                   poster="{{ '/assets/images/home/vsl-poster.webp' | relative_url }}"
+                   src="https://audio.loganenglishacademy.com/VSL%205-minute%20720p%20Final.mp4"
+                   aria-label="로건원어민영어 소개 영상, 한국어 자막"></video>
+            <button class="vsl-play" id="vsl-play" type="button" aria-label="소개 영상 재생, 4분 53초, 한국어 자막" hidden>
+              <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.8v16.4c0 .9 1 1.5 1.8 1L21 13c.8-.5.8-1.5 0-2L7.8 2.8C7 2.3 6 2.9 6 3.8z"/></svg></span>
+              <span class="cap" aria-hidden="true"><strong>안녕하세요, 원장 로건입니다.</strong><small>4분 53초 · 한국어 자막</small></span>
+            </button>
+          </div>
+          <script>
+            /* Without JavaScript the browser's own video controls are used. */
+            (function () {
+              var video = document.getElementById('vsl'), play = document.getElementById('vsl-play');
+              video.controls = false;
+              play.hidden = false;
+              play.addEventListener('click', function () {
+                play.hidden = true;
+                video.controls = true;
+                video.focus();
+                var started = video.play();
+                if (started) started.catch(function () {});
+              });
+            })();
+          </script>
           <div class="hero-actions">
             <a class="btn btn-gold" href="{{ '/about/' | relative_url }}">
               <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               네, 우리 아이는 준비됐어요
             </a>
-            <a class="btn btn-ghost" href="#video">영상으로 보기 (5분)</a>
           </div>
         </div>
-      </section>
-
-      <section class="sec vsl" id="video" aria-labelledby="video-title">
-        <p class="kicker">Meet Logan · 소개 영상</p>
-        <h2 id="video-title">로건원어민영어, 5분 영상으로 만나 보세요.</h2>
-        <p class="sub">어떻게 가르치는지, 아이들이 무엇을 얻는지, 학부모님이 자주 묻는 질문까지 로건 원장이 직접 말씀드립니다.</p>
-        <div class="vsl-frame">
-          <video id="vsl" controls playsinline preload="none" width="1280" height="720"
-                 poster="{{ '/assets/images/home/vsl-poster.webp' | relative_url }}"
-                 src="https://audio.loganenglishacademy.com/VSL%205-minute%20720p%20Final.mp4"
-                 aria-label="로건원어민영어 소개 영상, 한국어 자막"></video>
-          <button class="vsl-play" id="vsl-play" type="button" aria-label="소개 영상 재생, 4분 53초, 한국어 자막" hidden>
-            <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.8v16.4c0 .9 1 1.5 1.8 1L21 13c.8-.5.8-1.5 0-2L7.8 2.8C7 2.3 6 2.9 6 3.8z"/></svg></span>
-            <span class="cap" aria-hidden="true"><strong>안녕하세요, 원장 로건입니다.</strong><small>4분 53초 · 한국어 자막</small></span>
-          </button>
-        </div>
-        <div class="vsl-next">
-          <a class="btn btn-navy" href="{{ '/consult/' | relative_url }}">무료 상담 · 레벨 테스트 신청</a>
-          <a href="tel:+821025967060">전화 010-2596-7060</a>
-          <a href="https://booking.naver.com/booking/12/bizes/1773724/items/8198500" target="_blank" rel="noopener">네이버 예약</a>
-        </div>
-        <script>
-          /* Without JavaScript the browser's own video controls are used. */
-          (function () {
-            var video = document.getElementById('vsl'), play = document.getElementById('vsl-play');
-            video.controls = false;
-            play.hidden = false;
-            play.addEventListener('click', function () {
-              play.hidden = true;
-              video.controls = true;
-              video.focus();
-              var started = video.play();
-              if (started) started.catch(function () {});
-            });
-          })();
-        </script>
       </section>
 
       <section class="sec" id="why" aria-labelledby="why-title">
